@@ -6,22 +6,22 @@ const path = require('path');
 const SRC  = path.join(__dirname, '_src');
 const OUT  = path.join(__dirname, 'posts');
 const SITE = 'https://media.braintaiwan.com';
-const DATE = '2026.11.28';
-const SERIES = '代謝與血管危險因子';
+const DATE = '2026.11.29';
+const SERIES = '腦部感染與疫苗';
 
 const article = {
-  md:  '2026-11-28-glp1-weight-loss-injection-optic-nerve-naion.md',
-  out: '2026-11-28-glp1-weight-loss-injection-optic-nerve-naion.html',
+  md:  '2026-11-29-influenza-encephalopathy-ane-antiviral-window.md',
+  out: '2026-11-29-influenza-encephalopathy-ane-antiviral-window.html',
   title: '',
-  desc: "十一月二十六日，南投縣衛生局公布 GLP-1 流向專案稽查結果：七家藥局未憑醫師處方箋販售「猛健樂」，另有一家診所未設調劑處所即供藥，八家依《藥事法》查處，罰則三萬元至兩百萬元。衛福部長石崇良十一月十九日在立法院指出，GLP-1 違規樣態以「沒有醫師處方」最大宗、占四成。同月九日，美國食品藥物管理局要求所有 GLP-1 受體促效劑在仿單「警語及注意事項」加註非動脈炎性前段缺血性視神經病變（NAION），食藥署十一月十一日啟動整體安全性再評估。俗稱「眼中風」的 NAION 塞住的不在視網膜，而在視神經盤：神經纖維擠過口徑固定的鞏膜篩板，灌流不足造成腫脹、腫脹再壓迫血管，形成單眼、無痛、常在清晨發現的高度性視野缺損。Hathaway 等人二○二四年在一家轉診中心一萬六千八百二十七位病人中，糖尿病族群十七例對六例、風險比四點二八，過重與肥胖族群二十例對三例、風險比七點六四；《Diabetes Care》二○二六年人口層級資料則顯示，十萬六千八百五十八位 GLP-1 起始者一年內十四例（每十萬人十八點五例）對四十一萬六千三百六十九位 DPP-4 抑制劑起始者五十三例（每十萬人七點二例），調整後風險比二點五六；FDA 彙整一百二十六項試驗、十三萬四千餘人共撈出十五例可能 NAION，發生率每十萬人年六點四對三點八。超出的風險集中在較年輕者、男性、曾吸菸者與糖化血色素下降幅度大的人。",
-  tag: '代謝與血管 · 時事',
+  desc: "疾病管制署十一月二十五日宣布，三度延長的公費流感抗病毒藥劑擴大使用條件不再延長，十一月三十日截止，十二月一日起恢復原有條件。第四十六週類流感門急診八萬九千四百零三人次、連續第九週下降，但同期仍新增七十五例重症、二十三例死亡，本季累計七百九十一例重症、一百七十八例死亡，重症者百分之九十四點八未接種本季疫苗；十八歲以下兒少重症已破百、十三例死亡。九月下旬疾管署公布的南部兩歲男童，發燒超過四十度、快篩驗出A型流感、拿藥返家，隔天意識改變與癲癇發作，電腦斷層已見腦水腫，診斷急性壞死性腦病變，住院兩週後死亡。這類病人的腦脊髓液往往驗不到病毒：細胞激素風暴打鬆血腦障壁，兩側視丘對稱腫脹、出血、壞死——視丘是全腦的轉接板，代謝率高、供血血管長在分水嶺上，水腫一來先斷電，所以表現是叫不醒、抽搐而非肢體無力。Mizuguchi 一九九七年歸納的病例主要來自日本與台灣；二○○九年發現核孔蛋白 RANBP2 錯義突變是家族性與反覆型易感基因。美國疾病管制中心回顧二○二四至二五流感季，一百九十二件疑似通報中一百零九件為流感相關腦病變、三十七件為急性壞死性腦病變，整體七成四入加護、一成九死亡，急性壞死性腦病變死亡率四成一，五成五原本健康，符合接種資格者僅百分之十六接種。住院 H1N1pdm09 病人的個別參與者資料統合分析顯示抗病毒藥與較低死亡率相關、調整後勝算比約零點八一，四十八小時內治療關聯最強。",
+  tag: '腦部感染 · 時事',
 };
 const related = [
-  { out: '2026-11-28-glp1-weight-loss-injection-optic-nerve-naion.html', nav: '本篇', title: '「七家藥局、一家診所，沒有處方箋就把針遞出去」——南投前天攤開那份稽查名單，而瘦瘦針這個月被加上的那條警語，寫的是一條神經' },
+  { out: '2026-11-29-influenza-encephalopathy-ane-antiviral-window.html', nav: '本篇', title: '「快篩驗出A流、拿了藥回家，隔天就意識不清」——公費流感藥擴大對象明天截止，而流感走到腦子那條路上，病毒多半沒有親自到場' },
+  { out: '2026-11-28-glp1-weight-loss-injection-optic-nerve-naion.html', nav: '代謝與血管', title: '「七家藥局、一家診所，沒有處方箋就把針遞出去」——南投前天攤開那份稽查名單，而瘦瘦針這個月被加上的那條警語，寫的是一條神經' },
   { out: '2026-11-27-essential-tremor-misdiagnosis-focused-ultrasound.html', nav: '動作障礙', title: '「拿筷子、端水杯、扣鈕扣」——中山附醫前天把神波刀那套攤開，而手抖最容易出錯的一步，在機器開機之前' },
   { out: '2026-11-26-diagnostic-overshadowing-delirium-institution.html', nav: '精神症狀與神經', title: '「死者的鞋底藏著一封遺書」——蘆洲那兩間精神護理之家，和「他只是在想像」這句話在神經科的代價' },
   { out: '2026-11-25-medication-overuse-headache-painkiller-rebound.html', nav: '止痛藥與頭痛', title: '「止痛藥從每月幾顆吃到接近一百顆」——奇美醫院上週攤開的那個三十八歲個案，和止痛藥為什麼會反過來製造頭痛' },
-  { out: '2026-11-24-temperature-swing-stroke-warning-value.html', nav: '氣溫與腦血管', title: '「清晨關西六點六度，台北十六點五度」——今天鋒面又到，而國衛院在一百一十萬筆中風急診裡找出的警戒值，量的不是幾度，是差幾度' },
 ];
 
 function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
