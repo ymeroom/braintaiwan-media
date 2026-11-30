@@ -6,22 +6,22 @@ const path = require('path');
 const SRC  = path.join(__dirname, '_src');
 const OUT  = path.join(__dirname, 'posts');
 const SITE = 'https://media.braintaiwan.com';
-const DATE = '2026.11.29';
-const SERIES = '腦部感染與疫苗';
+const DATE = '2026.11.30';
+const SERIES = '周邊神經與脊椎';
 
 const article = {
-  md:  '2026-11-29-influenza-encephalopathy-ane-antiviral-window.md',
-  out: '2026-11-29-influenza-encephalopathy-ane-antiviral-window.html',
+  md:  '2026-11-30-prolonged-sitting-lumbar-disc-peroneal-nerve.md',
+  out: '2026-11-30-prolonged-sitting-lumbar-disc-peroneal-nerve.html',
   title: '',
-  desc: "疾病管制署十一月二十五日宣布，三度延長的公費流感抗病毒藥劑擴大使用條件不再延長，十一月三十日截止，十二月一日起恢復原有條件。第四十六週類流感門急診八萬九千四百零三人次、連續第九週下降，但同期仍新增七十五例重症、二十三例死亡，本季累計七百九十一例重症、一百七十八例死亡，重症者百分之九十四點八未接種本季疫苗；十八歲以下兒少重症已破百、十三例死亡。九月下旬疾管署公布的南部兩歲男童，發燒超過四十度、快篩驗出A型流感、拿藥返家，隔天意識改變與癲癇發作，電腦斷層已見腦水腫，診斷急性壞死性腦病變，住院兩週後死亡。這類病人的腦脊髓液往往驗不到病毒：細胞激素風暴打鬆血腦障壁，兩側視丘對稱腫脹、出血、壞死——視丘是全腦的轉接板，代謝率高、供血血管長在分水嶺上，水腫一來先斷電，所以表現是叫不醒、抽搐而非肢體無力。Mizuguchi 一九九七年歸納的病例主要來自日本與台灣；二○○九年發現核孔蛋白 RANBP2 錯義突變是家族性與反覆型易感基因。美國疾病管制中心回顧二○二四至二五流感季，一百九十二件疑似通報中一百零九件為流感相關腦病變、三十七件為急性壞死性腦病變，整體七成四入加護、一成九死亡，急性壞死性腦病變死亡率四成一，五成五原本健康，符合接種資格者僅百分之十六接種。住院 H1N1pdm09 病人的個別參與者資料統合分析顯示抗病毒藥與較低死亡率相關、調整後勝算比約零點八一，四十八小時內治療關聯最強。",
-  tag: '腦部感染 · 時事',
+  desc: "中時健康版十一月三十日再把同一個數字送上版面：每天坐超過十一小時，死亡風險飆四成；同月二十三日已登過一輪，TVBS、三立、聯合各做一次。數字來自 van der Ploeg 等人二○一二年《Archives of Internal Medicine》的澳洲研究，二十二萬兩千四百九十七名四十五歲以上成年人、追蹤中位數二點八年，每天坐十一小時以上者全因死亡風險比坐不到四小時者高四成，坐八到十一小時高一成五，調整運動量、體重、抽菸後關聯仍在，而七成五受試者運動量達標。但那個四成量的是死亡，不是腰。Wilke 等人一九九九年在《Spine》把直徑一點五毫米壓力計植入志願者 L4–L5 髓核：俯臥零點一 MPa、放鬆站立零點五、無支撐坐著零點四六、坐著前彎零點八三——坐著並沒有比站著高，高起來的是彎。Li 等人二○二二年《Life》的統合分析也顯示，只取近期研究，坐姿與站姿壓力沒有顯著差別。Lis 等人二○○七年《European Spine Journal》系統回顧發現單純坐姿時間與下背痛沒有建立起關聯，真正獨立相關的是坐著同時承受全身振動。真會被坐壞的那條神經在膝蓋外側腓骨頭：韓國 Yu 等人二○一三年整理的姿勢性共同腓神經麻痺，維持引發姿勢平均約一百二十四分鐘，多數屬神經失用，但垂足表現與椎間盤壓迫神經根極像，是誤診常客；二○二四年《JA Clinical Reports》一名二十八歲初產婦在硬脊膜外無痛分娩期間盤腿四小時後出現左側共同腓神經麻痺。世界衛生組織二○二○年指引建議減少靜態時間，卻明寫證據不足以訂出時數門檻——十一小時是研究分組的界線，不是生理學上的斷點。",
+  tag: '周邊神經 · 時事',
 };
 const related = [
-  { out: '2026-11-29-influenza-encephalopathy-ane-antiviral-window.html', nav: '本篇', title: '「快篩驗出A流、拿了藥回家，隔天就意識不清」——公費流感藥擴大對象明天截止，而流感走到腦子那條路上，病毒多半沒有親自到場' },
+  { out: '2026-11-30-prolonged-sitting-lumbar-disc-peroneal-nerve.html', nav: '本篇', title: '「每天坐超過十一小時，死亡風險飆四成」——今天又被推上版面的那個數字，量的是死亡，不是你的腰' },
+  { out: '2026-11-29-influenza-encephalopathy-ane-antiviral-window.html', nav: '腦部感染', title: '「快篩驗出A流、拿了藥回家，隔天就意識不清」——公費流感藥擴大對象明天截止，而流感走到腦子那條路上，病毒多半沒有親自到場' },
   { out: '2026-11-28-glp1-weight-loss-injection-optic-nerve-naion.html', nav: '代謝與血管', title: '「七家藥局、一家診所，沒有處方箋就把針遞出去」——南投前天攤開那份稽查名單，而瘦瘦針這個月被加上的那條警語，寫的是一條神經' },
   { out: '2026-11-27-essential-tremor-misdiagnosis-focused-ultrasound.html', nav: '動作障礙', title: '「拿筷子、端水杯、扣鈕扣」——中山附醫前天把神波刀那套攤開，而手抖最容易出錯的一步，在機器開機之前' },
   { out: '2026-11-26-diagnostic-overshadowing-delirium-institution.html', nav: '精神症狀與神經', title: '「死者的鞋底藏著一封遺書」——蘆洲那兩間精神護理之家，和「他只是在想像」這句話在神經科的代價' },
-  { out: '2026-11-25-medication-overuse-headache-painkiller-rebound.html', nav: '止痛藥與頭痛', title: '「止痛藥從每月幾顆吃到接近一百顆」——奇美醫院上週攤開的那個三十八歲個案，和止痛藥為什麼會反過來製造頭痛' },
 ];
 
 function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
