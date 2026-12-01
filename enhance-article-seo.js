@@ -114,12 +114,15 @@ function getDate(html) {
   return parts.join('-');
 }
 
+// 取出的描述來自已經 HTML 轉義過的 meta 屬性，必須先解碼再交給 escapeAttr，
+// 否則每跑一次就多轉義一層（`&amp;` → `&amp;amp;` → …）。
 function getDescription(file, html) {
-  return extract(/<meta name="description" content="([^"]*)"/, html)
+  const raw = extract(/<meta name="description" content="([^"]*)"/, html)
     || extract(/<meta property="og:description" content="([^"]*)"/, html)
     || extract(/<meta name="twitter:description" content="([^"]*)"/, html)
     || fallbackDescriptions[file]
     || `${getTitle(html)}。BrainTaiwan 神經科醫師以白話整理重點、警訊與下一步。`;
+  return decodeEntities(raw);
 }
 
 function getImage(html) {
