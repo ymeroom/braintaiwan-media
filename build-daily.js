@@ -6,22 +6,22 @@ const path = require('path');
 const SRC  = path.join(__dirname, '_src');
 const OUT  = path.join(__dirname, 'posts');
 const SITE = 'https://media.braintaiwan.com';
-const DATE = '2026.12.01';
-const SERIES = '癲癇與意識障礙';
+const DATE = '2026.12.02';
+const SERIES = '失智症與認知退化';
 
 const article = {
-  md:  '2026-12-01-driving-licence-review-epilepsy-seizure-free-interval.md',
-  out: '2026-12-01-driving-licence-review-epilepsy-seizure-free-interval.html',
+  md:  '2026-12-02-health-token-points-dementia-screening-gap.md',
+  out: '2026-12-02-health-token-points-dementia-screening-gap.html',
   title: '',
-  desc: "《道路交通管理處罰條例》第九十二條之二，十二月三十一日生效：駕駛人的體格或體能變化到不符合合格基準，就得把駕照繳回公路監理機關重新審查。交通部九月十五日預告的配套辦法把首波查核對象寫明為視覺功能障礙、癲癇與中度以上失智症，由公路局定期介接資料比對、監理機關通知當事人，醫療院所不必另外通報；初估持有相關身心障礙證明者約四萬七千人，但不等於都要重審，該繳回仍上路者機車罰一萬八到三萬六、汽車三萬六到六萬。台灣自二○二○年九月七日起放寬，癲癇者檢具「最近二年以上未發作」診斷證明可考領機車與普通小型車駕照，職業駕照不開放，每滿兩年換照。但兩年這條線比證據保守：Bonnett 等人二○一○年《BMJ》重新分析 MESS 試驗，單次無誘因發作後不論是否用藥，無發作滿六個月即落在各國監理界慣用風險門檻內；Drazkowski 等人二○○三年《Mayo Clinic Proceedings》顯示亞利桑那把無發作期從十二個月砍到三個月，前後各三年比較，發作相關車禍未顯著增加；Krauss 等人一九九九年《Neurology》以五十對配對病人找出的保護因子是無發作期長、有可靠前兆、過去非發作車禍少。而 Tierney 等人二○二四年《Epilepsy & Behavior》的五十七名「第一次發作就在開車時」病人裡，八成失去車輛控制、六成四撞車、近半受傷，五十例屬無誘因發作，復發風險要到滿十二個月未發作才穩定降到每月百分之二點五以下——這群人沒有診斷、沒有證明、沒有任何欄位可以介接，而資料比對撈得到的那一群，風險剛好最低。",
-  tag: '癲癇與意識障礙 · 時事',
+  desc: "健康幣十二月一日上午十點開放兌換：首波通路逾一萬五千處、兩百多項商品與服務，門檻為累積滿一千幣；衛福部長石崇良表示同意參加者九十七萬人，真正達標可兌換者二十九萬九千人。集點項目包含首次登入健康幣專區兩百幣、生活型態評估量表一百幣、成人預防保健八百幣、終身一次B、C型肝炎篩檢八百幣，幣值最高的是公費癌症篩檢與公費疫苗——清單幾乎蓋滿癌症與傳染病，卻沒有任何一格對應神經退化。台灣六十五歲以上失智症盛行率七點九九％、推估三十九點八萬人，國衛院十月十九日於雲林為失智症研究辦公室揭牌時推估二○四一年將倍增至六十八萬。《Lancet》失智症常設委員會二○二四年報告把可矯正風險因子增至十四項、族群可歸因比例四十五點三％，新增未矯正視力損失與偏高低密度脂蛋白膽固醇，並上調聽力損失的證據強度；Lin 等人二○二三年 ACHIEVE 試驗以九百七十七名七十至八十四歲未矯正聽損長者隨機分組追蹤三年，整體無統計差異，但高風險的 ARIC 次群組認知下降速度慢四十八％。國健署既有的長者健康整合式評估（量六力）涵蓋認知、行動、營養、視力、聽力、情緒，去年約三十六萬人受檢、今年預估五十萬，每四人即有一人至少一項需進一步關懷，最常見為視力、聽力與行動能力，但健康幣第一階段並未納入，副署長林莉茹指時程與獎勵額度尚未定案。國衛院陳為堅團隊今年三月於《JAMA Network Open》以 HALST 世代追蹤四千多名五十五歲以上認知正常者六年，APOE ε4 帶因者認知退化較快、帶兩個更明顯，台灣帶一個者約一成七。",
+  tag: '失智症與認知退化 · 時事',
 };
 const related = [
-  { out: '2026-12-01-driving-licence-review-epilepsy-seizure-free-interval.html', nav: '本篇', title: '「視覺功能障礙、癲癇、中度以上失智列首波」——那條要駕駛人把駕照繳回去重審的法律，三十天後生效，而它看得見的人風險最低' },
+  { out: '2026-12-02-health-token-points-dementia-screening-gap.html', nav: '本篇', title: '「九十七萬人報了名，只有二十九萬九千人換得到東西」——健康幣昨天開櫃，而那張集點清單上沒有一格是留給大腦的' },
+  { out: '2026-12-01-driving-licence-review-epilepsy-seizure-free-interval.html', nav: '癲癇', title: '「視覺功能障礙、癲癇、中度以上失智列首波」——那條要駕駛人把駕照繳回去重審的法律，三十天後生效，而它看得見的人風險最低' },
   { out: '2026-11-30-prolonged-sitting-lumbar-disc-peroneal-nerve.html', nav: '周邊神經', title: '「每天坐超過十一小時，死亡風險飆四成」——今天又被推上版面的那個數字，量的是死亡，不是你的腰' },
   { out: '2026-11-29-influenza-encephalopathy-ane-antiviral-window.html', nav: '腦部感染', title: '「快篩驗出A流、拿了藥回家，隔天就意識不清」——公費流感藥擴大對象明天截止，而流感走到腦子那條路上，病毒多半沒有親自到場' },
   { out: '2026-11-28-glp1-weight-loss-injection-optic-nerve-naion.html', nav: '代謝與血管', title: '「七家藥局、一家診所，沒有處方箋就把針遞出去」——南投前天攤開那份稽查名單，而瘦瘦針這個月被加上的那條警語，寫的是一條神經' },
-  { out: '2026-11-27-essential-tremor-misdiagnosis-focused-ultrasound.html', nav: '動作障礙', title: '「拿筷子、端水杯、扣鈕扣」——中山附醫前天把神波刀那套攤開，而手抖最容易出錯的一步，在機器開機之前' },
 ];
 
 function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
