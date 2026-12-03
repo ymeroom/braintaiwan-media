@@ -6,22 +6,22 @@ const path = require('path');
 const SRC  = path.join(__dirname, '_src');
 const OUT  = path.join(__dirname, 'posts');
 const SITE = 'https://media.braintaiwan.com';
-const DATE = '2026.12.02';
-const SERIES = '失智症與認知退化';
+const DATE = '2026.12.03';
+const SERIES = '頭部外傷與腦震盪';
 
 const article = {
-  md:  '2026-12-02-health-token-points-dementia-screening-gap.md',
-  out: '2026-12-02-health-token-points-dementia-screening-gap.html',
+  md:  '2026-12-03-minor-head-injury-conscious-not-clear.md',
+  out: '2026-12-03-minor-head-injury-conscious-not-clear.html',
   title: '',
-  desc: "健康幣十二月一日上午十點開放兌換：首波通路逾一萬五千處、兩百多項商品與服務，門檻為累積滿一千幣；衛福部長石崇良表示同意參加者九十七萬人，真正達標可兌換者二十九萬九千人。集點項目包含首次登入健康幣專區兩百幣、生活型態評估量表一百幣、成人預防保健八百幣、終身一次B、C型肝炎篩檢八百幣，幣值最高的是公費癌症篩檢與公費疫苗——清單幾乎蓋滿癌症與傳染病，卻沒有任何一格對應神經退化。台灣六十五歲以上失智症盛行率七點九九％、推估三十九點八萬人，國衛院十月十九日於雲林為失智症研究辦公室揭牌時推估二○四一年將倍增至六十八萬。《Lancet》失智症常設委員會二○二四年報告把可矯正風險因子增至十四項、族群可歸因比例四十五點三％，新增未矯正視力損失與偏高低密度脂蛋白膽固醇，並上調聽力損失的證據強度；Lin 等人二○二三年 ACHIEVE 試驗以九百七十七名七十至八十四歲未矯正聽損長者隨機分組追蹤三年，整體無統計差異，但高風險的 ARIC 次群組認知下降速度慢四十八％。國健署既有的長者健康整合式評估（量六力）涵蓋認知、行動、營養、視力、聽力、情緒，去年約三十六萬人受檢、今年預估五十萬，每四人即有一人至少一項需進一步關懷，最常見為視力、聽力與行動能力，但健康幣第一階段並未納入，副署長林莉茹指時程與獎勵額度尚未定案。國衛院陳為堅團隊今年三月於《JAMA Network Open》以 HALST 世代追蹤四千多名五十五歲以上認知正常者六年，APOE ε4 帶因者認知退化較快、帶兩個更明顯，台灣帶一個者約一成七。",
-  tag: '失智症與認知退化 · 時事',
+  desc: "彰化田中鎮代表會十二月二日質詢散會後於停車場外爆發肢體衝突，四人受傷送醫：代表會主席曾福傳送往員林基督教醫院，後腦、臉部與鼻部紅腫流血、後腰疼痛，意識清醒；鎮長蕭淑芬表示其丈夫頭部遭撞擊造成腦震盪，已自仁和醫院轉往員榮醫院，全案報請彰化地檢署偵辦。腦震盪的本體是加速減速造成的軸突剪力與離子通道大量開放，鉀外流、鈣內流、麩胺酸釋出，細胞耗能倍增而腦血流同時下降——Giza 與 Hovda 描述的神經代謝瀑布，解釋了為何電腦斷層正常仍可能有腦震盪。昏迷指數十三到十五分屬輕度頭部外傷，Stiell 等人二○○五年《JAMA》兩千七百零七人研究中，單是滿分十五分的一千八百二十二人即有九十七人（五點三％）存在臨床上重要的腦傷、八人（零點四％）需神經外科處置。加拿大頭部電腦斷層準則以兩小時後昏迷指數、顱骨與顱底骨折徵象、嘔吐兩次以上、六十五歲以上、三十分鐘以上失憶與危險機轉篩選影像對象，二○○一年《The Lancet》原始研究中高風險因子對需神經外科處置的敏感度為一○○％，且僅需三分之一病人接受斷層；服用抗凝血劑者依 Menditto 等人研究宜觀察二十四小時後再次影像。Nelson 等人二○一九年 TRACK-TBI 研究顯示輕度腦傷者一年後仍有五十三％留有功能障礙，骨科外傷對照組為三十八％。",
+  tag: '頭部外傷與腦震盪 · 時事',
 };
 const related = [
-  { out: '2026-12-02-health-token-points-dementia-screening-gap.html', nav: '本篇', title: '「九十七萬人報了名，只有二十九萬九千人換得到東西」——健康幣昨天開櫃，而那張集點清單上沒有一格是留給大腦的' },
+  { out: '2026-12-03-minor-head-injury-conscious-not-clear.html', nav: '本篇', title: '「四個人送醫，意識都清楚」——田中代表會外昨天那場互毆，而「意識清楚」在急診只是起點，不是結論' },
+  { out: '2026-12-02-health-token-points-dementia-screening-gap.html', nav: '失智症', title: '「九十七萬人報了名，只有二十九萬九千人換得到東西」——健康幣昨天開櫃，而那張集點清單上沒有一格是留給大腦的' },
   { out: '2026-12-01-driving-licence-review-epilepsy-seizure-free-interval.html', nav: '癲癇', title: '「視覺功能障礙、癲癇、中度以上失智列首波」——那條要駕駛人把駕照繳回去重審的法律，三十天後生效，而它看得見的人風險最低' },
   { out: '2026-11-30-prolonged-sitting-lumbar-disc-peroneal-nerve.html', nav: '周邊神經', title: '「每天坐超過十一小時，死亡風險飆四成」——今天又被推上版面的那個數字，量的是死亡，不是你的腰' },
   { out: '2026-11-29-influenza-encephalopathy-ane-antiviral-window.html', nav: '腦部感染', title: '「快篩驗出A流、拿了藥回家，隔天就意識不清」——公費流感藥擴大對象明天截止，而流感走到腦子那條路上，病毒多半沒有親自到場' },
-  { out: '2026-11-28-glp1-weight-loss-injection-optic-nerve-naion.html', nav: '代謝與血管', title: '「七家藥局、一家診所，沒有處方箋就把針遞出去」——南投前天攤開那份稽查名單，而瘦瘦針這個月被加上的那條警語，寫的是一條神經' },
 ];
 
 function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
