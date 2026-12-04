@@ -6,22 +6,22 @@ const path = require('path');
 const SRC  = path.join(__dirname, '_src');
 const OUT  = path.join(__dirname, 'posts');
 const SITE = 'https://media.braintaiwan.com';
-const DATE = '2026.12.03';
-const SERIES = '頭部外傷與腦震盪';
+const DATE = '2026.12.04';
+const SERIES = '腦中風與腦血管';
 
 const article = {
-  md:  '2026-12-03-minor-head-injury-conscious-not-clear.md',
-  out: '2026-12-03-minor-head-injury-conscious-not-clear.html',
+  md:  '2026-12-04-intracerebral-hemorrhage-surgery-decision.md',
+  out: '2026-12-04-intracerebral-hemorrhage-surgery-decision.html',
   title: '',
-  desc: "彰化田中鎮代表會十二月二日質詢散會後於停車場外爆發肢體衝突，四人受傷送醫：代表會主席曾福傳送往員林基督教醫院，後腦、臉部與鼻部紅腫流血、後腰疼痛，意識清醒；鎮長蕭淑芬表示其丈夫頭部遭撞擊造成腦震盪，已自仁和醫院轉往員榮醫院，全案報請彰化地檢署偵辦。腦震盪的本體是加速減速造成的軸突剪力與離子通道大量開放，鉀外流、鈣內流、麩胺酸釋出，細胞耗能倍增而腦血流同時下降——Giza 與 Hovda 描述的神經代謝瀑布，解釋了為何電腦斷層正常仍可能有腦震盪。昏迷指數十三到十五分屬輕度頭部外傷，Stiell 等人二○○五年《JAMA》兩千七百零七人研究中，單是滿分十五分的一千八百二十二人即有九十七人（五點三％）存在臨床上重要的腦傷、八人（零點四％）需神經外科處置。加拿大頭部電腦斷層準則以兩小時後昏迷指數、顱骨與顱底骨折徵象、嘔吐兩次以上、六十五歲以上、三十分鐘以上失憶與危險機轉篩選影像對象，二○○一年《The Lancet》原始研究中高風險因子對需神經外科處置的敏感度為一○○％，且僅需三分之一病人接受斷層；服用抗凝血劑者依 Menditto 等人研究宜觀察二十四小時後再次影像。Nelson 等人二○一九年 TRACK-TBI 研究顯示輕度腦傷者一年後仍有五十三％留有功能障礙，骨科外傷對照組為三十八％。",
-  tag: '頭部外傷與腦震盪 · 時事',
+  desc: "孫淑媚十二月三日晚間在 Threads 發文求救，表示姊姊突發腦溢血、在內湖三軍總醫院昏迷，正在等神經外科醫師；深夜前她再更新，姊姊已進開刀房，留言區立委邱議瑩回覆「我處理中」後刪文另生爭議。腦溢血即自發性腦內出血，是急性中風中死亡最快的一型，美國心臟協會與美國中風學會二○二二年指引載明早期死亡率三到四成。危險有一半來自血塊佔據的空間與周邊水腫，血灌進腦室堵住腦脊髓液出路則使全腦壓力上升。Hemphill 等人二○○一年的腦出血評分以昏迷指數、年齡、出血位置、血塊體積與腦室內出血預測預後，推導世代中零分二十六人全存活、滿分五分六人全死亡。手術證據則拉扯三十年：STICH 收一千零三十三人，良好結果二十六％對二十四％、p 值零點四一四；STICH II 六百零一人，不良結果五十九％對六十二％、p 值零點三六七；二○二四年 ENRICH 三百人顯示微創清除於一百八十天功能較好，但好處主要來自腦葉出血；同年 SWITCH 的深部出血去顱骨減壓極重度殘障或死亡四十四％對五十八％，校正後風險比零點七七、信賴區間跨過一。相對地，Ma 等人二○二三年 INTERACT3 在一百二十一間醫院、七千零三十六名患者證實早期積極降血壓合併血糖、體溫與抗凝血處理的照護套組，可將不良功能結果共同勝算比降至零點八六、嚴重不良事件由兩成降至一成六——而這一段不需要排刀，也不需要任何人打電話。",
+  tag: '腦中風與腦血管 · 時事',
 };
 const related = [
-  { out: '2026-12-03-minor-head-injury-conscious-not-clear.html', nav: '本篇', title: '「四個人送醫，意識都清楚」——田中代表會外昨天那場互毆，而「意識清楚」在急診只是起點，不是結論' },
+  { out: '2026-12-04-intracerebral-hemorrhage-surgery-decision.html', nav: '本篇', title: '「人在三總昏迷，正在等神經外科醫師」——孫淑媚昨晚那則求救貼文，而腦溢血最難的一關是刀該不該開' },
+  { out: '2026-12-03-minor-head-injury-conscious-not-clear.html', nav: '頭部外傷', title: '「四個人送醫，意識都清楚」——田中代表會外昨天那場互毆，而「意識清楚」在急診只是起點，不是結論' },
   { out: '2026-12-02-health-token-points-dementia-screening-gap.html', nav: '失智症', title: '「九十七萬人報了名，只有二十九萬九千人換得到東西」——健康幣昨天開櫃，而那張集點清單上沒有一格是留給大腦的' },
   { out: '2026-12-01-driving-licence-review-epilepsy-seizure-free-interval.html', nav: '癲癇', title: '「視覺功能障礙、癲癇、中度以上失智列首波」——那條要駕駛人把駕照繳回去重審的法律，三十天後生效，而它看得見的人風險最低' },
-  { out: '2026-11-30-prolonged-sitting-lumbar-disc-peroneal-nerve.html', nav: '周邊神經', title: '「每天坐超過十一小時，死亡風險飆四成」——今天又被推上版面的那個數字，量的是死亡，不是你的腰' },
-  { out: '2026-11-29-influenza-encephalopathy-ane-antiviral-window.html', nav: '腦部感染', title: '「快篩驗出A流、拿了藥回家，隔天就意識不清」——公費流感藥擴大對象明天截止，而流感走到腦子那條路上，病毒多半沒有親自到場' },
+  { out: '2026-11-24-temperature-swing-stroke-warning-value.html', nav: '中風', title: '「清晨關西六點六度，台北十六點五度」——今天鋒面又到，而國衛院在一百一十萬筆中風急診裡找出的警戒值，量的不是幾度，是差幾度' },
 ];
 
 function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
