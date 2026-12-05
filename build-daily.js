@@ -6,22 +6,22 @@ const path = require('path');
 const SRC  = path.join(__dirname, '_src');
 const OUT  = path.join(__dirname, 'posts');
 const SITE = 'https://media.braintaiwan.com';
-const DATE = '2026.12.04';
-const SERIES = '腦中風與腦血管';
+const DATE = '2026.12.05';
+const SERIES = '腦瘤與神經腫瘤';
 
 const article = {
-  md:  '2026-12-04-intracerebral-hemorrhage-surgery-decision.md',
-  out: '2026-12-04-intracerebral-hemorrhage-surgery-decision.html',
+  md:  '2026-12-05-adjuvant-osimertinib-brain-metastasis-nhi.md',
+  out: '2026-12-05-adjuvant-osimertinib-brain-metastasis-nhi.html',
   title: '',
-  desc: "孫淑媚十二月三日晚間在 Threads 發文求救，表示姊姊突發腦溢血、在內湖三軍總醫院昏迷，正在等神經外科醫師；深夜前她再更新，姊姊已進開刀房，留言區立委邱議瑩回覆「我處理中」後刪文另生爭議。腦溢血即自發性腦內出血，是急性中風中死亡最快的一型，美國心臟協會與美國中風學會二○二二年指引載明早期死亡率三到四成。危險有一半來自血塊佔據的空間與周邊水腫，血灌進腦室堵住腦脊髓液出路則使全腦壓力上升。Hemphill 等人二○○一年的腦出血評分以昏迷指數、年齡、出血位置、血塊體積與腦室內出血預測預後，推導世代中零分二十六人全存活、滿分五分六人全死亡。手術證據則拉扯三十年：STICH 收一千零三十三人，良好結果二十六％對二十四％、p 值零點四一四；STICH II 六百零一人，不良結果五十九％對六十二％、p 值零點三六七；二○二四年 ENRICH 三百人顯示微創清除於一百八十天功能較好，但好處主要來自腦葉出血；同年 SWITCH 的深部出血去顱骨減壓極重度殘障或死亡四十四％對五十八％，校正後風險比零點七七、信賴區間跨過一。相對地，Ma 等人二○二三年 INTERACT3 在一百二十一間醫院、七千零三十六名患者證實早期積極降血壓合併血糖、體溫與抗凝血處理的照護套組，可將不良功能結果共同勝算比降至零點八六、嚴重不良事件由兩成降至一成六——而這一段不需要排刀，也不需要任何人打電話。",
-  tag: '腦中風與腦血管 · 時事',
+  desc: "健保署十二月三日宣布，自十二月一日起擴大癌症新藥給付：含 osimertinib 成分藥品新增用於早期肺癌術後輔助治療，含 ribociclib 成分藥品納入高復發風險早期乳癌輔助治療，兩項合計每年約五千九百五十人受惠；再加上放寬轉移性乳癌療程限制與荷爾蒙受體陽性比例，以及卵巢癌、大腸直腸癌、肝癌與多發性骨髓瘤的調整，整體每年約一萬名病友受惠，由癌症新藥暫時性支付專款支應、一年藥費五十五億元，署長陳亮妤稱肺癌與乳癌早晚期治療已一○○％接軌 NCCN 指引，總統隔天在臉書表示明年再投入六十億元。文章從神經科的角度看這份公告：Cagney 等人二○一七年以 SEER 資料庫掃過一百三十萬兩千一百六十六名原發部位不在中樞神經系統的非血液癌症患者，其中兩萬六千四百三十人（二％）在確診時腦內已有轉移、已有遠端轉移者占百分之十二點一，量級比所有原發性腦瘤加起來還大，而血腦屏障讓身體腫瘤被壓住、腦內那一顆照樣長大成為常態。ADAURA 把六百八十二名完全切除、帶 EGFR 突變的第一 B 到第三 A 期肺癌病人隨機分為三百三十九人服用 osimertinib 與三百四十三人安慰劑，二○二○年《New England Journal of Medicine》主要結果中樞神經系統無疾病存活風險比零點一八（九五％信賴區間零點一○到零點三三），二十四個月時九十八％對八十五％腦內乾淨；二○二三年最終整體存活分析五年存活率八十八％對七十八％、風險比零點四九、p 值小於零點○○一，更新後中樞神經系統風險比零點三六。最後指出早期肺癌術後標準追蹤不含常規腦部磁振造影，所以被擋掉的那一顆腦轉移不會出現在任何報告上。",
+  tag: '腦瘤與神經腫瘤 · 時事',
 };
 const related = [
-  { out: '2026-12-04-intracerebral-hemorrhage-surgery-decision.html', nav: '本篇', title: '「人在三總昏迷，正在等神經外科醫師」——孫淑媚昨晚那則求救貼文，而腦溢血最難的一關是刀該不該開' },
-  { out: '2026-12-03-minor-head-injury-conscious-not-clear.html', nav: '頭部外傷', title: '「四個人送醫，意識都清楚」——田中代表會外昨天那場互毆，而「意識清楚」在急診只是起點，不是結論' },
-  { out: '2026-12-02-health-token-points-dementia-screening-gap.html', nav: '失智症', title: '「九十七萬人報了名，只有二十九萬九千人換得到東西」——健康幣昨天開櫃，而那張集點清單上沒有一格是留給大腦的' },
-  { out: '2026-12-01-driving-licence-review-epilepsy-seizure-free-interval.html', nav: '癲癇', title: '「視覺功能障礙、癲癇、中度以上失智列首波」——那條要駕駛人把駕照繳回去重審的法律，三十天後生效，而它看得見的人風險最低' },
-  { out: '2026-11-24-temperature-swing-stroke-warning-value.html', nav: '中風', title: '「清晨關西六點六度，台北十六點五度」——今天鋒面又到，而國衛院在一百一十萬筆中風急診裡找出的警戒值，量的不是幾度，是差幾度' },
+  { out: '2026-12-05-adjuvant-osimertinib-brain-metastasis-nhi.html', nav: '本篇', title: '「肺癌、乳癌治療提前至早期，估一萬人受惠」——健保前天那份公告，而那顆藥最漂亮的數字躺在腦子那一欄' },
+  { out: '2026-11-19-plexiform-neurofibroma-mek-nhi-age-limit.html', nav: '神經腫瘤', title: '「原先估五十人，現在超過七十個孩子在用」——癌藥基金首案攤出成績，而那條年齡線把一群人留在外面' },
+  { out: '2026-10-18-idh-glioma-vorasidenib-seizure.html', nav: '腦瘤', title: '「突發癲癇可能是唯一的開場」——健保擴大七種新藥那天，腦瘤那顆口服藥把時間買回來' },
+  { out: '2026-09-19-brain-tumor-stroke-mimic.html', nav: '假性中風', title: '「隔天連手機都拿不住」——一顆四公分的腦瘤把自己演成中風，而拆穿它的是時間' },
+  { out: '2026-12-04-intracerebral-hemorrhage-surgery-decision.html', nav: '腦出血', title: '「人在三總昏迷，正在等神經外科醫師」——孫淑媚那則求救貼文，而腦溢血最難的一關是刀該不該開' },
 ];
 
 function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
