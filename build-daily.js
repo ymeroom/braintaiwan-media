@@ -6,22 +6,22 @@ const path = require('path');
 const SRC  = path.join(__dirname, '_src');
 const OUT  = path.join(__dirname, 'posts');
 const SITE = 'https://media.braintaiwan.com';
-const DATE = '2026.12.05';
-const SERIES = '腦瘤與神經腫瘤';
+const DATE = '2026.12.06';
+const SERIES = '高溫與環境暴露';
 
 const article = {
-  md:  '2026-12-05-adjuvant-osimertinib-brain-metastasis-nhi.md',
-  out: '2026-12-05-adjuvant-osimertinib-brain-metastasis-nhi.html',
+  md:  '2026-12-06-december-record-heat-acclimatization-brain.md',
+  out: '2026-12-06-december-record-heat-acclimatization-brain.html',
   title: '',
-  desc: "健保署十二月三日宣布，自十二月一日起擴大癌症新藥給付：含 osimertinib 成分藥品新增用於早期肺癌術後輔助治療，含 ribociclib 成分藥品納入高復發風險早期乳癌輔助治療，兩項合計每年約五千九百五十人受惠；再加上放寬轉移性乳癌療程限制與荷爾蒙受體陽性比例，以及卵巢癌、大腸直腸癌、肝癌與多發性骨髓瘤的調整，整體每年約一萬名病友受惠，由癌症新藥暫時性支付專款支應、一年藥費五十五億元，署長陳亮妤稱肺癌與乳癌早晚期治療已一○○％接軌 NCCN 指引，總統隔天在臉書表示明年再投入六十億元。文章從神經科的角度看這份公告：Cagney 等人二○一七年以 SEER 資料庫掃過一百三十萬兩千一百六十六名原發部位不在中樞神經系統的非血液癌症患者，其中兩萬六千四百三十人（二％）在確診時腦內已有轉移、已有遠端轉移者占百分之十二點一，量級比所有原發性腦瘤加起來還大，而血腦屏障讓身體腫瘤被壓住、腦內那一顆照樣長大成為常態。ADAURA 把六百八十二名完全切除、帶 EGFR 突變的第一 B 到第三 A 期肺癌病人隨機分為三百三十九人服用 osimertinib 與三百四十三人安慰劑，二○二○年《New England Journal of Medicine》主要結果中樞神經系統無疾病存活風險比零點一八（九五％信賴區間零點一○到零點三三），二十四個月時九十八％對八十五％腦內乾淨；二○二三年最終整體存活分析五年存活率八十八％對七十八％、風險比零點四九、p 值小於零點○○一，更新後中樞神經系統風險比零點三六。最後指出早期肺癌術後標準追蹤不含常規腦部磁振造影，所以被擋掉的那一顆腦轉移不會出現在任何報告上。",
-  tag: '腦瘤與神經腫瘤 · 時事',
+  desc: "宜蘭測站十二月五日量到二十九點四度，是一九三五年設站以來十二月的最高溫；同一天馬祖二十五點三度，也刷掉二○○四年設站以來的十二月紀錄；台北六日預報三十到三十三度，挑戰一九三四年留下的三十一點五度，中央氣象署歸因於超強聖嬰與菲律賓東側偏強的反旋式環流。文章從神經科的角度看這波十二月高溫：Périard 等人二○一五年在《Scandinavian Journal of Medicine & Science in Sports》整理熱適應機制，大部分適應在接觸熱的前四天發生、整套約三週完成，最關鍵的一項是排汗提前且量增、血漿容積擴張，而熱適應完成者發生嚴重熱傷害的風險下降——十二月的身體正好是按冬天校正的。Anderson 與 Bell 二○一一年在《Environmental Health Perspectives》分析一九八七到二○○五年美國四十三個社區，發現熱浪越強、越久、越早出現在季節裡，死亡風險越高。Bouchama 與 Knochel 二○○二年《New England Journal of Medicine》的中暑定義是核心體溫超過四十度加上中樞神經功能障礙；Walter 與 Carraretto 二○一六年《Critical Care》指出連輕度短時間的體溫上升就測得到認知變化，單一次高熱可留下可能永久的神經與認知障礙，小腦最不耐熱。Semenza 等人一九九六年《New England Journal of Medicine》對一九九五年芝加哥熱浪的病例對照研究顯示臥床者死亡風險為五點五倍、無法自理者四點一倍，若每戶都有能運轉的冷氣，逾五成死亡可避免。最後接上九日起東北季風南下、北部高溫掉到二十五至二十七度、十日至十二日二十一至二十三度的預報，以及 Gasparrini 等人二○一五年《The Lancet》十三國三百八十四個地點七千四百多萬筆死亡資料的結果：非最適溫度佔全部死亡百分之七點七一，其中低溫七點二九、高溫○點四二，且極端日的貢獻小於溫和但不理想的日子。",
+  tag: '高溫與環境暴露 · 時事',
 };
 const related = [
-  { out: '2026-12-05-adjuvant-osimertinib-brain-metastasis-nhi.html', nav: '本篇', title: '「肺癌、乳癌治療提前至早期，估一萬人受惠」——健保前天那份公告，而那顆藥最漂亮的數字躺在腦子那一欄' },
-  { out: '2026-11-19-plexiform-neurofibroma-mek-nhi-age-limit.html', nav: '神經腫瘤', title: '「原先估五十人，現在超過七十個孩子在用」——癌藥基金首案攤出成績，而那條年齡線把一群人留在外面' },
-  { out: '2026-10-18-idh-glioma-vorasidenib-seizure.html', nav: '腦瘤', title: '「突發癲癇可能是唯一的開場」——健保擴大七種新藥那天，腦瘤那顆口服藥把時間買回來' },
-  { out: '2026-09-19-brain-tumor-stroke-mimic.html', nav: '假性中風', title: '「隔天連手機都拿不住」——一顆四公分的腦瘤把自己演成中風，而拆穿它的是時間' },
-  { out: '2026-12-04-intracerebral-hemorrhage-surgery-decision.html', nav: '腦出血', title: '「人在三總昏迷，正在等神經外科醫師」——孫淑媚那則求救貼文，而腦溢血最難的一關是刀該不該開' },
+  { out: '2026-12-06-december-record-heat-acclimatization-brain.html', nav: '本篇', title: '「宜蘭二十九點四度、馬祖二十五點三度」——兩個十二月紀錄昨天同一天被改寫，而你的體溫調節是按冬天校正的' },
+  { out: '2026-11-24-temperature-swing-stroke-warning-value.html', nav: '溫差', title: '「清晨關西六點六度，台北十六點五度」——鋒面又到，而國衛院在一百一十萬筆急診裡找出的警戒值，量的不是幾度，是差幾度' },
+  { out: '2026-09-05-heat-illness-brain-emergency.html', nav: '熱傷害', title: '「秋天了怎麼還會中暑」——氣象署說九到十一月偏暖，而中暑的判斷點從來不在溫度計上' },
+  { out: '2026-09-30-anticholinergic-drugs-sweating-heat.html', nav: '藥物與排汗', title: '「橙燈亮在九月的最後一天」——三十六度又回來了，而有些藥會先把你的汗關掉' },
+  { out: '2026-10-22-extreme-heat-air-pollution-brain.html', nav: '極端高溫', title: '「連續三天四十度」——那場兵推把熱傷害寫進第一階段，而停電就在同一格' },
 ];
 
 function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
