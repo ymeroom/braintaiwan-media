@@ -6,22 +6,22 @@ const path = require('path');
 const SRC  = path.join(__dirname, '_src');
 const OUT  = path.join(__dirname, 'posts');
 const SITE = 'https://media.braintaiwan.com';
-const DATE = '2026.12.06';
-const SERIES = '高溫與環境暴露';
+const DATE = '2026.12.07';
+const SERIES = '代謝與血管危險因子';
 
 const article = {
-  md:  '2026-12-06-december-record-heat-acclimatization-brain.md',
-  out: '2026-12-06-december-record-heat-acclimatization-brain.html',
+  md:  '2026-12-07-kidney-report-strain-vessel-brain.md',
+  out: '2026-12-07-kidney-report-strain-vessel-brain.html',
   title: '',
-  desc: "宜蘭測站十二月五日量到二十九點四度，是一九三五年設站以來十二月的最高溫；同一天馬祖二十五點三度，也刷掉二○○四年設站以來的十二月紀錄；台北六日預報三十到三十三度，挑戰一九三四年留下的三十一點五度，中央氣象署歸因於超強聖嬰與菲律賓東側偏強的反旋式環流。文章從神經科的角度看這波十二月高溫：Périard 等人二○一五年在《Scandinavian Journal of Medicine & Science in Sports》整理熱適應機制，大部分適應在接觸熱的前四天發生、整套約三週完成，最關鍵的一項是排汗提前且量增、血漿容積擴張，而熱適應完成者發生嚴重熱傷害的風險下降——十二月的身體正好是按冬天校正的。Anderson 與 Bell 二○一一年在《Environmental Health Perspectives》分析一九八七到二○○五年美國四十三個社區，發現熱浪越強、越久、越早出現在季節裡，死亡風險越高。Bouchama 與 Knochel 二○○二年《New England Journal of Medicine》的中暑定義是核心體溫超過四十度加上中樞神經功能障礙；Walter 與 Carraretto 二○一六年《Critical Care》指出連輕度短時間的體溫上升就測得到認知變化，單一次高熱可留下可能永久的神經與認知障礙，小腦最不耐熱。Semenza 等人一九九六年《New England Journal of Medicine》對一九九五年芝加哥熱浪的病例對照研究顯示臥床者死亡風險為五點五倍、無法自理者四點一倍，若每戶都有能運轉的冷氣，逾五成死亡可避免。最後接上九日起東北季風南下、北部高溫掉到二十五至二十七度、十日至十二日二十一至二十三度的預報，以及 Gasparrini 等人二○一五年《The Lancet》十三國三百八十四個地點七千四百多萬筆死亡資料的結果：非最適溫度佔全部死亡百分之七點七一，其中低溫七點二九、高溫○點四二，且極端日的貢獻小於溫和但不理想的日子。",
-  tag: '高溫與環境暴露 · 時事',
+  desc: "國家衛生研究院與台灣腎臟醫學會十二月四日公布《2026 台灣腎病年報》，今年第一次把透析前的慢性腎臟病整套納入，涵蓋六十多萬名早期到末期病人。最常被引用的是一組達標率：血脂百分之八十二點六達標、血糖百分之五十六點二，血壓壓到一百三十／八十以下的只有百分之三十二點六；排除人口老化後，新發透析率從二○一八年每百萬人三百一十五人降到二○二三年的兩百七十七人，盛行率年變化率首次轉負。文章從神經科角度切入：二○○九年 Ito 等人在《Hypertension Research》提出的「承壓血管假說」指出，腎臟近髓質的入球小動脈與腦內的穿通動脈都直接掛在高壓大血管上，必須在很短距離內把壓力從一百多降到十幾，中間沒有緩衝，因此長期高壓會同時傷害兩邊——這也解釋了為什麼白蛋白尿能預測中風與心血管事件。二○○八年 Ikram 等人在《Stroke》以鹿特丹族群影像資料發現腎功能較差者腦白質病變量較多，且扣除心血管危險因子後關係仍存在；二○一○年 Lee 等人在《BMJ》的統合分析顯示腎功能下降者中風風險約高出四成三；二○一四年 Toyoda 與 Ninomiya 在《Lancet Neurology》指出慢性腎病病人的腦血管病發生率更高、出血比例更高、恢復更差。二○一九年 SPRINT MIND 研究群在《JAMA》發表四百四十九位受試者的腦部磁振造影結果：收縮壓壓到一百二十以下者白質病變四年增加○點九二立方公分，標準組為一點四五。二○○八年溫啟邦等人在《Lancet》以四十六萬多名成人健檢資料算出台灣慢性腎病盛行率接近百分之十二，知道自己有的只有百分之三點五。",
+  tag: '代謝與血管危險因子 · 時事',
 };
 const related = [
-  { out: '2026-12-06-december-record-heat-acclimatization-brain.html', nav: '本篇', title: '「宜蘭二十九點四度、馬祖二十五點三度」——兩個十二月紀錄昨天同一天被改寫，而你的體溫調節是按冬天校正的' },
-  { out: '2026-11-24-temperature-swing-stroke-warning-value.html', nav: '溫差', title: '「清晨關西六點六度，台北十六點五度」——鋒面又到，而國衛院在一百一十萬筆急診裡找出的警戒值，量的不是幾度，是差幾度' },
-  { out: '2026-09-05-heat-illness-brain-emergency.html', nav: '熱傷害', title: '「秋天了怎麼還會中暑」——氣象署說九到十一月偏暖，而中暑的判斷點從來不在溫度計上' },
-  { out: '2026-09-30-anticholinergic-drugs-sweating-heat.html', nav: '藥物與排汗', title: '「橙燈亮在九月的最後一天」——三十六度又回來了，而有些藥會先把你的汗關掉' },
-  { out: '2026-10-22-extreme-heat-air-pollution-brain.html', nav: '極端高溫', title: '「連續三天四十度」——那場兵推把熱傷害寫進第一階段，而停電就在同一格' },
+  { out: '2026-12-07-kidney-report-strain-vessel-brain.html', nav: '本篇', title: '「血壓達標的只有三成二」——腎病年報上週五攤開那張成績單，而腎臟和腦子用的是同一種承壓血管' },
+  { out: '2026-09-28-three-highs-brain-small-vessel.html', nav: '三高', title: '「三到六成不知道自己有」——世界心臟日前那組三高數字，最先記帳的器官不是心臟' },
+  { out: '2026-08-31-metabolic-syndrome-brain-risk.html', nav: '代謝症候群', title: '「五項裡中三項」——代謝症候群這張帳單，腦子付的比心臟早' },
+  { out: '2026-10-10-homocysteine-stroke-cognition.html', nav: '健檢指標', title: '「健檢別只看紅字」——醫師點的第五項指標不在三高裡，而它同時連著中風和腦萎縮' },
+  { out: '2026-11-05-prediabetes-small-fiber-neuropathy.html', nav: '血糖', title: '「不到八人就一人」——國健署前天把糖尿病盛行率十三點一攤開來，而周邊神經從來不認六點五那條線' },
 ];
 
 function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
