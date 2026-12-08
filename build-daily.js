@@ -6,22 +6,22 @@ const path = require('path');
 const SRC  = path.join(__dirname, '_src');
 const OUT  = path.join(__dirname, 'posts');
 const SITE = 'https://media.braintaiwan.com';
-const DATE = '2026.12.07';
-const SERIES = '代謝與血管危險因子';
+const DATE = '2026.12.08';
+const SERIES = '兒童神經發展與關鍵期';
 
 const article = {
-  md:  '2026-12-07-kidney-report-strain-vessel-brain.md',
-  out: '2026-12-07-kidney-report-strain-vessel-brain.html',
+  md:  '2026-12-08-preschool-dilated-screening-amblyopia-critical-period.md',
+  out: '2026-12-08-preschool-dilated-screening-amblyopia-critical-period.html',
   title: '',
-  desc: "國家衛生研究院與台灣腎臟醫學會十二月四日公布《2026 台灣腎病年報》，今年第一次把透析前的慢性腎臟病整套納入，涵蓋六十多萬名早期到末期病人。最常被引用的是一組達標率：血脂百分之八十二點六達標、血糖百分之五十六點二，血壓壓到一百三十／八十以下的只有百分之三十二點六；排除人口老化後，新發透析率從二○一八年每百萬人三百一十五人降到二○二三年的兩百七十七人，盛行率年變化率首次轉負。文章從神經科角度切入：二○○九年 Ito 等人在《Hypertension Research》提出的「承壓血管假說」指出，腎臟近髓質的入球小動脈與腦內的穿通動脈都直接掛在高壓大血管上，必須在很短距離內把壓力從一百多降到十幾，中間沒有緩衝，因此長期高壓會同時傷害兩邊——這也解釋了為什麼白蛋白尿能預測中風與心血管事件。二○○八年 Ikram 等人在《Stroke》以鹿特丹族群影像資料發現腎功能較差者腦白質病變量較多，且扣除心血管危險因子後關係仍存在；二○一○年 Lee 等人在《BMJ》的統合分析顯示腎功能下降者中風風險約高出四成三；二○一四年 Toyoda 與 Ninomiya 在《Lancet Neurology》指出慢性腎病病人的腦血管病發生率更高、出血比例更高、恢復更差。二○一九年 SPRINT MIND 研究群在《JAMA》發表四百四十九位受試者的腦部磁振造影結果：收縮壓壓到一百二十以下者白質病變四年增加○點九二立方公分，標準組為一點四五。二○○八年溫啟邦等人在《Lancet》以四十六萬多名成人健檢資料算出台灣慢性腎病盛行率接近百分之十二，知道自己有的只有百分之三點五。",
-  tag: '代謝與血管危險因子 · 時事',
+  desc: "總統府健康台灣推動委員會十二月八日下午開第九次會議，衛福部報告「優化兒童健康照護政策」，題目是視力保健、口腔健康、肥胖防治與兒童發展，二○二六到二○三○年估計經費一百五十七點二億元，視力保健的做法是導入學齡前散瞳驗光篩檢並建立跨部會資料串接與追蹤機制，幼兒專責醫師照護年齡明年七月起由三歲延伸到六歲。依據是國健署十一月三十日公布的篩檢結果：一百一十四學年度補助七縣市、一萬四千九百九十三名幼兒園大班兒童接受散瞳屈光度數檢測，百分之五十八已近視或進入近視前期，百分之十四點四疑似弱視；一百一十五學年度擴大至十三縣市、約三萬五千名大班兒童。文章從神經科角度切入：近視是光學問題，弱視不是。二○○六年 Holmes 與 Clarke 在《The Lancet》的回顧把弱視定義為眼睛結構無異常、度數也矯正後視力仍上不來，問題出在視覺皮質。一九七○年 Hubel 與 Wiesel 在《The Journal of Physiology》以單眼遮蓋小貓量出關鍵期時間表：第四週開始敏感、第六到第八週最敏感、第三個月底幾乎關窗，最敏感期間只遮三到四天，該眼能驅動的皮質細胞就大幅減少。二○一一年 Holmes 等人在《Archives of Ophthalmology》比較三歲到未滿十三歲單眼弱視兒童的治療反應，七歲到未滿十三歲組明顯較差（四組比較 p 均小於零點零四），七歲以下各組之間沒有差別。近視的本土證據則是二○一三年吳佩昌等人在《Ophthalmology》的研究：南台灣兩校五百七十一名七到十一歲學童，下課趕到戶外者一年新發近視百分之八點四一，對照組百分之十七點六五。結尾指出「疑似弱視」只是轉介單不是診斷，視覺皮質那扇窗按孩子的歲數走，不等資料串接完成。",
+  tag: '兒童神經發展 · 時事',
 };
 const related = [
-  { out: '2026-12-07-kidney-report-strain-vessel-brain.html', nav: '本篇', title: '「血壓達標的只有三成二」——腎病年報上週五攤開那張成績單，而腎臟和腦子用的是同一種承壓血管' },
-  { out: '2026-09-28-three-highs-brain-small-vessel.html', nav: '三高', title: '「三到六成不知道自己有」——世界心臟日前那組三高數字，最先記帳的器官不是心臟' },
-  { out: '2026-08-31-metabolic-syndrome-brain-risk.html', nav: '代謝症候群', title: '「五項裡中三項」——代謝症候群這張帳單，腦子付的比心臟早' },
-  { out: '2026-10-10-homocysteine-stroke-cognition.html', nav: '健檢指標', title: '「健檢別只看紅字」——醫師點的第五項指標不在三高裡，而它同時連著中風和腦萎縮' },
-  { out: '2026-11-05-prediabetes-small-fiber-neuropathy.html', nav: '血糖', title: '「不到八人就一人」——國健署前天把糖尿病盛行率十三點一攤開來，而周邊神經從來不認六點五那條線' },
+  { out: '2026-12-08-preschool-dilated-screening-amblyopia-critical-period.html', nav: '本篇', title: '「一萬四千九百九十三個孩子點了散瞳藥水，一成四被標為疑似弱視」——健康台灣委員會今天下午談視力保健，而弱視那一欄算的不是眼睛' },
+  { out: '2026-10-05-vision-loss-dementia-adult-checkup.html', nav: '視力', title: '「十月一號以後才算」——健康幣吵到第五天還在吵回溯，而那張八百幣的健檢表單上，眼睛從頭到尾沒被量過' },
+  { out: '2026-08-22-child-teen-headache-school.html', nav: '兒童', title: '「他只有上學才頭痛」——從 10.71% 爬到 42.64%，孩子的頭痛不是等長大就會好' },
+  { out: '2026-11-28-glp1-weight-loss-injection-optic-nerve-naion.html', nav: '視神經', title: '「七家藥局、一家診所，沒有處方箋就把針遞出去」——南投前天攤開那份稽查名單，而瘦瘦針這個月被加上的那條警語，寫的是一條神經' },
+  { out: '2026-11-15-glp1-naion-drug-injury-relief.html', nav: '藥害', title: '「一覺醒來右眼就看不見了」——瘦瘦針失明的國內首例這週攤上檯面，而審議委員會卡住的地方是「適應症」兩個字' },
 ];
 
 function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
