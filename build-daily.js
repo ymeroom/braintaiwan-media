@@ -6,22 +6,22 @@ const path = require('path');
 const SRC  = path.join(__dirname, '_src');
 const OUT  = path.join(__dirname, 'posts');
 const SITE = 'https://media.braintaiwan.com';
-const DATE = '2026.12.08';
-const SERIES = '兒童神經發展與關鍵期';
+const DATE = '2026.12.09';
+const SERIES = '睡眠與大腦';
 
 const article = {
-  md:  '2026-12-08-preschool-dilated-screening-amblyopia-critical-period.md',
-  out: '2026-12-08-preschool-dilated-screening-amblyopia-critical-period.html',
+  md:  '2026-12-09-sleep-duration-u-curve-organ-age.md',
+  out: '2026-12-09-sleep-duration-u-curve-organ-age.html',
   title: '',
-  desc: "總統府健康台灣推動委員會十二月八日下午開第九次會議，衛福部報告「優化兒童健康照護政策」，題目是視力保健、口腔健康、肥胖防治與兒童發展，二○二六到二○三○年估計經費一百五十七點二億元，視力保健的做法是導入學齡前散瞳驗光篩檢並建立跨部會資料串接與追蹤機制，幼兒專責醫師照護年齡明年七月起由三歲延伸到六歲。依據是國健署十一月三十日公布的篩檢結果：一百一十四學年度補助七縣市、一萬四千九百九十三名幼兒園大班兒童接受散瞳屈光度數檢測，百分之五十八已近視或進入近視前期，百分之十四點四疑似弱視；一百一十五學年度擴大至十三縣市、約三萬五千名大班兒童。文章從神經科角度切入：近視是光學問題，弱視不是。二○○六年 Holmes 與 Clarke 在《The Lancet》的回顧把弱視定義為眼睛結構無異常、度數也矯正後視力仍上不來，問題出在視覺皮質。一九七○年 Hubel 與 Wiesel 在《The Journal of Physiology》以單眼遮蓋小貓量出關鍵期時間表：第四週開始敏感、第六到第八週最敏感、第三個月底幾乎關窗，最敏感期間只遮三到四天，該眼能驅動的皮質細胞就大幅減少。二○一一年 Holmes 等人在《Archives of Ophthalmology》比較三歲到未滿十三歲單眼弱視兒童的治療反應，七歲到未滿十三歲組明顯較差（四組比較 p 均小於零點零四），七歲以下各組之間沒有差別。近視的本土證據則是二○一三年吳佩昌等人在《Ophthalmology》的研究：南台灣兩校五百七十一名七到十一歲學童，下課趕到戶外者一年新發近視百分之八點四一，對照組百分之十七點六五。結尾指出「疑似弱視」只是轉介單不是診斷，視覺皮質那扇窗按孩子的歲數走，不等資料串接完成。",
-  tag: '兒童神經發展 · 時事',
+  desc: "十二月七日中時新聞網的標題是「睡得多卻傷腦！50萬人研究曝長壽睡眠時間：別超過8小時」，隔天民視跟上，說法大同小異：睡太久器官會老得比較快。被引用的研究是五月十三日登在《Nature》的〈Sleep chart of biological ageing clocks in middle and late life〉，哥倫比亞大學 Junhao Wen 與 MULTI Consortium 的作品：以英國生物資料庫三十七到八十四歲的資料，用活體影像、血漿蛋白質體與代謝體造出二十三個生物年齡時鐘、覆蓋十七個器官系統，其中九個與睡眠時數呈 U 型關係，低點落在六點四到七點八小時之間，隨器官與性別移動，反應最陡的是腦的蛋白質體時鐘。文章指出那條曲線有兩隻腳，而台灣這批標題只踩了右邊那隻。二○一七年 Westwood 等人在《Neurology》用佛萊明罕世代兩千四百五十七人追十年、兩百三十四人被診斷失智：每晚睡超過九小時者風險是六到九小時者的兩倍（風險比 2.01，95% 信賴區間 1.24 到 3.26），橫斷面上全腦體積較小，從正常睡眠轉成長睡者風險比 2.43；作者自己的解讀是長睡為神經退化已在走的標記，波士頓大學新聞稿因此寫明限制睡眠時間不太可能降低失智風險。二○一九年 Henry 等人在《International Journal of Epidemiology》以三十九萬五千八百零三名參與者、七十七個單核苷酸變異做孟德爾隨機化，線性分析沒看到基因上睡得較久會讓視覺記憶或反應時間變差。二○○八年 Lauderdale 等人在《Epidemiology》比對 CARDIA 世代芝加哥站的自述與腕動計實測，相關係數零點四七、實際睡五小時者平均多報約一點二小時，所以六點四到七點八是自述尺度上的區間。台灣去年安眠藥用量五億零四百萬顆、平均每天一百三十八萬顆，會被「別超過8小時」勾住的人多半站在 U 型左邊。結尾指出長睡當不成處方，但「比以前睡得久」可以當轉介線索，而病史裡那一格記的是今天的答案，不是這五年的斜率。",
+  tag: '睡眠與大腦 · 時事',
 };
 const related = [
-  { out: '2026-12-08-preschool-dilated-screening-amblyopia-critical-period.html', nav: '本篇', title: '「一萬四千九百九十三個孩子點了散瞳藥水，一成四被標為疑似弱視」——健康台灣委員會今天下午談視力保健，而弱視那一欄算的不是眼睛' },
-  { out: '2026-10-05-vision-loss-dementia-adult-checkup.html', nav: '視力', title: '「十月一號以後才算」——健康幣吵到第五天還在吵回溯，而那張八百幣的健檢表單上，眼睛從頭到尾沒被量過' },
-  { out: '2026-08-22-child-teen-headache-school.html', nav: '兒童', title: '「他只有上學才頭痛」——從 10.71% 爬到 42.64%，孩子的頭痛不是等長大就會好' },
-  { out: '2026-11-28-glp1-weight-loss-injection-optic-nerve-naion.html', nav: '視神經', title: '「七家藥局、一家診所，沒有處方箋就把針遞出去」——南投前天攤開那份稽查名單，而瘦瘦針這個月被加上的那條警語，寫的是一條神經' },
-  { out: '2026-11-15-glp1-naion-drug-injury-relief.html', nav: '藥害', title: '「一覺醒來右眼就看不見了」——瘦瘦針失明的國內首例這週攤上檯面，而審議委員會卡住的地方是「適應症」兩個字' },
+  { out: '2026-12-09-sleep-duration-u-curve-organ-age.html', nav: '本篇', title: '「別超過8小時」——昨天那批標題全壓在 U 型曲線右邊那隻腳，而那隻腳在原始論文裡是一條病徵' },
+  { out: '2026-11-23-aging-brain-nightly-wash-slow-waves.html', nav: '慢波', title: '「睡飽7、8個小時還是累？」——昨天報紙那個問句問得對，而麻省理工十天前在半夜掃出來的答案是：六十歲後縮小的不是時數，是波' },
+  { out: '2026-11-03-daytime-napping-dementia-signal.html', nav: '打瞌睡', title: '「不小心就睡著的那一種」——長輩打瞌睡這週滾完了台灣健康版，而十年追蹤裡出事的不是睡多久' },
+  { out: '2026-10-13-sleeping-pill-five-hundred-million-bbti.html', nav: '安眠藥', title: '「平均每天一百三十八萬顆」——安眠藥用量首破五億顆那天，醫界端出的替代方案不是另一顆藥' },
+  { out: '2026-10-02-insomnia-stroke-diagnosis-gap.html', nav: '失眠', title: '「失眠者中風風險高二六%」——這個數字這週上了台灣新聞，而關鍵差別藏在「睡不好」與「失眠症」之間' },
 ];
 
 function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
