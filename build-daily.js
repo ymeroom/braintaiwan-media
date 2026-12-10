@@ -6,22 +6,22 @@ const path = require('path');
 const SRC  = path.join(__dirname, '_src');
 const OUT  = path.join(__dirname, 'posts');
 const SITE = 'https://media.braintaiwan.com';
-const DATE = '2026.12.09';
-const SERIES = '睡眠與大腦';
+const DATE = '2026.12.10';
+const SERIES = '失智症與認知退化';
 
 const article = {
-  md:  '2026-12-09-sleep-duration-u-curve-organ-age.md',
-  out: '2026-12-09-sleep-duration-u-curve-organ-age.html',
+  md:  '2026-12-10-smell-test-dementia-earliest-sign.md',
+  out: '2026-12-10-smell-test-dementia-earliest-sign.html',
   title: '',
-  desc: "十二月七日中時新聞網的標題是「睡得多卻傷腦！50萬人研究曝長壽睡眠時間：別超過8小時」，隔天民視跟上，說法大同小異：睡太久器官會老得比較快。被引用的研究是五月十三日登在《Nature》的〈Sleep chart of biological ageing clocks in middle and late life〉，哥倫比亞大學 Junhao Wen 與 MULTI Consortium 的作品：以英國生物資料庫三十七到八十四歲的資料，用活體影像、血漿蛋白質體與代謝體造出二十三個生物年齡時鐘、覆蓋十七個器官系統，其中九個與睡眠時數呈 U 型關係，低點落在六點四到七點八小時之間，隨器官與性別移動，反應最陡的是腦的蛋白質體時鐘。文章指出那條曲線有兩隻腳，而台灣這批標題只踩了右邊那隻。二○一七年 Westwood 等人在《Neurology》用佛萊明罕世代兩千四百五十七人追十年、兩百三十四人被診斷失智：每晚睡超過九小時者風險是六到九小時者的兩倍（風險比 2.01，95% 信賴區間 1.24 到 3.26），橫斷面上全腦體積較小，從正常睡眠轉成長睡者風險比 2.43；作者自己的解讀是長睡為神經退化已在走的標記，波士頓大學新聞稿因此寫明限制睡眠時間不太可能降低失智風險。二○一九年 Henry 等人在《International Journal of Epidemiology》以三十九萬五千八百零三名參與者、七十七個單核苷酸變異做孟德爾隨機化，線性分析沒看到基因上睡得較久會讓視覺記憶或反應時間變差。二○○八年 Lauderdale 等人在《Epidemiology》比對 CARDIA 世代芝加哥站的自述與腕動計實測，相關係數零點四七、實際睡五小時者平均多報約一點二小時，所以六點四到七點八是自述尺度上的區間。台灣去年安眠藥用量五億零四百萬顆、平均每天一百三十八萬顆，會被「別超過8小時」勾住的人多半站在 U 型左邊。結尾指出長睡當不成處方，但「比以前睡得久」可以當轉介線索，而病史裡那一格記的是今天的答案，不是這五年的斜率。",
-  tag: '睡眠與大腦 · 時事',
+  desc: "十二月五日中時新聞網的標題是「失智症10年前就有『超前預警』比健忘還早 醫：注意鼻子」，隔天壹蘋寫成「聞不到花香竟成失智警訊」，源頭是重症醫師黃軒的臉書貼文：嗅覺退化可能比健忘早五到十年，並附一套閉眼、單側鼻孔聞咖啡粉與蒜頭的居家自測。文章從神經科角度拆這則新聞的兩半。預測能力那一半站得住：Devanand 等人 2015 年《Neurology》以紐約北曼哈頓多族裔世代一千零三十七人做四十題 UPSIT，追蹤期間一百零一人走到阿茲海默症失智，且在基線認知正常者中，嗅覺辨識比語文記憶更能預測後續認知下降；Roberts 等人 2016 年《JAMA Neurology》以梅約診所老化研究一千四百三十位認知正常者平均追三點五年、兩百五十例新發輕度認知障礙，嗅覺最差四分位相對最佳四分位風險比 2.18（95% CI 1.36–3.51），趨勢 p 小於 0.001。「嗅球最早壞」那一半則與解剖資料不合：Braak 夫婦 1991 年《Acta Neuropathologica》的分期起點在穿內嗅皮質，Braak 等人 2011 年《Journal of Neuropathology and Experimental Neurology》兩千三百三十二顆腦中有五十八例 tau 只在藍斑核、皮質乾淨，而 Attems 等人 2014 年同刊五百三十六例解剖顯示嗅球 tau 隨 Braak 分期上升，是跟著病程走。因此嗅覺辨識測得早，靠的是氣味命名要借用最早出事的內側顳葉。居家自測方向反了：Murphy 等人 2002 年《JAMA》在比弗丹鎮兩千四百九十一位五十三到九十七歲居民中實測嗅覺障礙二成四點五、八十到九十七歲達六成二點五，自述卻只有九點五%。花生醬測驗（Stamps 等人 2013）隔年被 Doty 等人以 UPSIT 分側施測二十位病人複製失敗。台灣端引用中央社十月底國衛院推估：失智診斷照護服務比率六成七點六、十縣市低於平均。結尾指出走失的三成已經有症狀卻還沒掛上門診，而醫師自己的初診單上根本沒有嗅覺那一欄。",
+  tag: '失智症與認知退化 · 時事',
 };
 const related = [
-  { out: '2026-12-09-sleep-duration-u-curve-organ-age.html', nav: '本篇', title: '「別超過8小時」——昨天那批標題全壓在 U 型曲線右邊那隻腳，而那隻腳在原始論文裡是一條病徵' },
-  { out: '2026-11-23-aging-brain-nightly-wash-slow-waves.html', nav: '慢波', title: '「睡飽7、8個小時還是累？」——昨天報紙那個問句問得對，而麻省理工十天前在半夜掃出來的答案是：六十歲後縮小的不是時數，是波' },
-  { out: '2026-11-03-daytime-napping-dementia-signal.html', nav: '打瞌睡', title: '「不小心就睡著的那一種」——長輩打瞌睡這週滾完了台灣健康版，而十年追蹤裡出事的不是睡多久' },
-  { out: '2026-10-13-sleeping-pill-five-hundred-million-bbti.html', nav: '安眠藥', title: '「平均每天一百三十八萬顆」——安眠藥用量首破五億顆那天，醫界端出的替代方案不是另一顆藥' },
-  { out: '2026-10-02-insomnia-stroke-diagnosis-gap.html', nav: '失眠', title: '「失眠者中風風險高二六%」——這個數字這週上了台灣新聞，而關鍵差別藏在「睡不好」與「失眠症」之間' },
+  { out: '2026-12-10-smell-test-dementia-earliest-sign.html', nav: '本篇', title: '「比健忘早十年」——嗅覺那則新聞這幾天滾完台灣健康版，而解剖資料裡嗅球不是最先倒的那一張牌' },
+  { out: '2026-12-02-health-token-points-dementia-screening-gap.html', nav: '健康幣', title: '「九十七萬人報了名，只有二十九萬九千人換得到東西」——健康幣昨天開櫃，而那張集點清單上沒有一格是留給大腦的' },
+  { out: '2026-11-13-dementia-basic-act-mci.html', nav: '基本法', title: '「兩天只通過六個字」——失智症基本法昨天卡在輕度認知障礙要不要納入，而腦子那一側的帳在症狀出現的二十五年前就開始記' },
+  { out: '2026-10-14-grip-strength-dementia.html', nav: '握力', title: '「握力每少五公斤」——今天那則失智新聞的數字，在原始論文裡其實有兩個版本' },
+  { out: '2026-09-03-dementia-diagnosis-gap.html', nav: '診斷落差', title: '「推估 5,778 人，確診 3,569 人」——國際失智症月開跑，中間那兩千人在哪裡' },
 ];
 
 function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
