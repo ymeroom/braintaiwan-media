@@ -6,22 +6,22 @@ const path = require('path');
 const SRC  = path.join(__dirname, '_src');
 const OUT  = path.join(__dirname, 'posts');
 const SITE = 'https://media.braintaiwan.com';
-const DATE = '2026.12.10';
-const SERIES = '失智症與認知退化';
+const DATE = '2026.12.11';
+const SERIES = '腦部感染與疫苗';
 
 const article = {
-  md:  '2026-12-10-smell-test-dementia-earliest-sign.md',
-  out: '2026-12-10-smell-test-dementia-earliest-sign.html',
+  md:  '2026-12-11-mystery-virus-rumor-fever-allodynia.md',
+  out: '2026-12-11-mystery-virus-rumor-fever-allodynia.html',
   title: '',
-  desc: "十二月五日中時新聞網的標題是「失智症10年前就有『超前預警』比健忘還早 醫：注意鼻子」，隔天壹蘋寫成「聞不到花香竟成失智警訊」，源頭是重症醫師黃軒的臉書貼文：嗅覺退化可能比健忘早五到十年，並附一套閉眼、單側鼻孔聞咖啡粉與蒜頭的居家自測。文章從神經科角度拆這則新聞的兩半。預測能力那一半站得住：Devanand 等人 2015 年《Neurology》以紐約北曼哈頓多族裔世代一千零三十七人做四十題 UPSIT，追蹤期間一百零一人走到阿茲海默症失智，且在基線認知正常者中，嗅覺辨識比語文記憶更能預測後續認知下降；Roberts 等人 2016 年《JAMA Neurology》以梅約診所老化研究一千四百三十位認知正常者平均追三點五年、兩百五十例新發輕度認知障礙，嗅覺最差四分位相對最佳四分位風險比 2.18（95% CI 1.36–3.51），趨勢 p 小於 0.001。「嗅球最早壞」那一半則與解剖資料不合：Braak 夫婦 1991 年《Acta Neuropathologica》的分期起點在穿內嗅皮質，Braak 等人 2011 年《Journal of Neuropathology and Experimental Neurology》兩千三百三十二顆腦中有五十八例 tau 只在藍斑核、皮質乾淨，而 Attems 等人 2014 年同刊五百三十六例解剖顯示嗅球 tau 隨 Braak 分期上升，是跟著病程走。因此嗅覺辨識測得早，靠的是氣味命名要借用最早出事的內側顳葉。居家自測方向反了：Murphy 等人 2002 年《JAMA》在比弗丹鎮兩千四百九十一位五十三到九十七歲居民中實測嗅覺障礙二成四點五、八十到九十七歲達六成二點五，自述卻只有九點五%。花生醬測驗（Stamps 等人 2013）隔年被 Doty 等人以 UPSIT 分側施測二十位病人複製失敗。台灣端引用中央社十月底國衛院推估：失智診斷照護服務比率六成七點六、十縣市低於平均。結尾指出走失的三成已經有症狀卻還沒掛上門診，而醫師自己的初診單上根本沒有嗅覺那一欄。",
-  tag: '失智症與認知退化 · 時事',
+  desc: "疾管署長羅一鈞昨天在臉書列了五點，第一點就是「國內外均未偵測到傳言所稱的新病毒」。被回應的是前一天在 Threads 上滾起來的一則自述：高燒退不下來、咳到肺會痛、皮膚一碰就痛，流感和新冠都驗陰性，於是被推測成「比 COVID 還痛苦」的新東西，原作者後來自己改口說只是個人猜測。羅一鈞給的答案很平淡：社區裡約六成的呼吸道感染本來就不是流感也不是新冠，而是腺病毒、副流感病毒、鼻病毒、人類間質肺炎病毒和黴漿菌；流感剛在十二月一日被宣告脫離流行期，本季累計八百六十六例併發重症、兩百零二例死亡；被討論的新冠變異株 PJ.2.1 國內只驗到一例境外移入。文章要拆的是前半句的前提——把「高燒不退、全身痛」當成病毒兇猛的證據，等於假設症狀由病毒決定，而從神經科看這個假設是錯的。病毒塞在鼻腔與氣管黏膜裡，沒辦法直接把體溫推高；免疫細胞釋出的細胞激素傳到下視丘前端轉成前列腺素 E2，再把體溫設定點往上調。二○○七年 Lazarus 等人在《Nature Neuroscience》只在中視前核刪掉前列腺素 EP3 受體，老鼠對發熱原的發燒反應就消失了——溫度不是被加熱，是恆溫器被重設，所以你在三十九度下覺得冷。全身痠痛、不想動、不想吃那一整套叫疾病行為，「皮膚一碰就痛」是觸摸痛；二○○八年 Dantzer 等人在《Nature Reviews Neuroscience》的回顧把它寫成一句話：周邊感染的細胞激素作用在腦上，由腦把症狀生出來，那是省電模式而不是損傷報告。強弱還可以量：一九九八年 Hayden 等人在《Journal of Clinical Investigation》把 H1N1 接進十九位志願者鼻腔，鼻腔介白素-6 與干擾素-α 第二天衝到最高，且和病毒量、體溫、鼻水量、症狀分數同步起落——你覺得自己有多慘，量到的是自己免疫反應的音量。既然症狀是通用輸出，就寫不出病毒的簽名：二○○五年 Call 等人在《JAMA》的系統性回顧結論是臨床表現能認出類流感，卻不足以確認或排除流感，所以該看社區監測資料再決定投藥。真正該盯的那一欄不是痛，是疾管署警示清單裡的意識改變：二○一八年 Okuno 等人在《Clinical Infectious Diseases》整理日本二○一○到二○一五年的流感相關腦病變共三百八十五例，年齡中位數七歲、七成四未滿十八歲，每季發生率兒童每百萬人二點八三例、成人零點一九例，但死亡率整體九%、六十五歲以上達兩成。痛得最誇張的人多半幾天就好，該掛急診的那一種反而不吵——叫不太醒、問三句答錯兩句、突然抽起來。",
+  tag: '腦部感染與疫苗 · 時事',
 };
 const related = [
-  { out: '2026-12-10-smell-test-dementia-earliest-sign.html', nav: '本篇', title: '「比健忘早十年」——嗅覺那則新聞這幾天滾完台灣健康版，而解剖資料裡嗅球不是最先倒的那一張牌' },
-  { out: '2026-12-02-health-token-points-dementia-screening-gap.html', nav: '健康幣', title: '「九十七萬人報了名，只有二十九萬九千人換得到東西」——健康幣昨天開櫃，而那張集點清單上沒有一格是留給大腦的' },
-  { out: '2026-11-13-dementia-basic-act-mci.html', nav: '基本法', title: '「兩天只通過六個字」——失智症基本法昨天卡在輕度認知障礙要不要納入，而腦子那一側的帳在症狀出現的二十五年前就開始記' },
-  { out: '2026-10-14-grip-strength-dementia.html', nav: '握力', title: '「握力每少五公斤」——今天那則失智新聞的數字，在原始論文裡其實有兩個版本' },
-  { out: '2026-09-03-dementia-diagnosis-gap.html', nav: '診斷落差', title: '「推估 5,778 人，確診 3,569 人」——國際失智症月開跑，中間那兩千人在哪裡' },
+  { out: '2026-12-11-mystery-virus-rumor-fever-allodynia.html', nav: '本篇', title: '「高燒不退、皮膚一碰就痛」——網傳新病毒昨天燒上社群，而這兩個症狀是你的腦子下的指令' },
+  { out: '2026-12-10-smell-test-dementia-earliest-sign.html', nav: '嗅覺測驗', title: '「比健忘早十年」——嗅覺那則新聞這幾天滾完台灣健康版，而解剖資料裡嗅球不是最先倒的那一張牌' },
+  { out: '2026-12-09-sleep-duration-u-curve-organ-age.html', nav: '睡眠時數', title: '「別超過8小時」——昨天那批標題全壓在 U 型曲線右邊那隻腳，而那隻腳在原始論文裡是一條病徵' },
+  { out: '2026-12-07-kidney-report-strain-vessel-brain.html', nav: '血壓達標', title: '「血壓達標的只有三成二」——腎病年報上週五攤開那張成績單，而腎臟和腦子用的是同一種承壓血管' },
+  { out: '2026-12-04-intracerebral-hemorrhage-surgery-decision.html', nav: '腦溢血', title: '「人在三總昏迷，正在等神經外科醫師」——孫淑媚昨晚那則求救貼文，而腦溢血最難的一關是刀該不該開' },
 ];
 
 function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
