@@ -6,22 +6,22 @@ const path = require('path');
 const SRC  = path.join(__dirname, '_src');
 const OUT  = path.join(__dirname, 'posts');
 const SITE = 'https://media.braintaiwan.com';
-const DATE = '2026.12.12';
-const SERIES = '腦中風與腦血管';
+const DATE = '2026.12.13';
+const SERIES = '癲癇與意識障礙';
 
 const article = {
-  md:  '2026-12-12-stroke-decision-delay-silent-deficit.md',
-  out: '2026-12-12-stroke-decision-delay-silent-deficit.html',
+  md:  '2026-12-13-cardiac-arrest-rosc-brain-outcome.md',
+  out: '2026-12-13-cardiac-arrest-rosc-brain-outcome.html',
   title: '',
-  desc: "台大醫院腦中風加護病房主任湯頌君說，十二月八日凌晨他趕回醫院時病床全滿，只能向別的加護病房借床。台灣腦中風學會十二月九日開記者會，把這段時間命名為「歲末十大腦中風急性誘發因子」，而雙和醫院陳龍在同一場丟出的數字是：在藥物可用時間內到院的病人只有兩成四，真正接受血栓溶解治療的只有百分之八點五，延誤歸成三個行為——覺得「休息一下就好」、自己開車送醫、到急診還在猶豫。這篇文章要說的是第一個行為不只是觀念問題，它本身就是這個疾病的一部分。腦實質裡沒有痛覺受器，會痛的是腦膜和血管壁；二○○五年 Tentschert 等人在《Stroke》清點兩千一百九十六位缺血性中風或暫時性腦缺血病人，發作當下有頭痛的是五百八十八人、兩成七，剩下七成多身上沒有一個會叫的零件。中風的訊號不是加上來的而是減掉的，加法會響，減法不會。更麻煩的是該去發現它的那個器官就是壞掉的那個：右側大腦受損的病人有一部分對自己癱掉的手完全沒有病識感，二○○五年 Baier 與 Karnath 在《Journal of Neurology, Neurosurgery and Psychiatry》重整過病覺缺失的判定方式，二○○七年 Orfei 等人在《Brain》的系統性回顧把解剖指紋指向右半腦。而真正吃掉時間的那一段，病人自己也不在場：二○一三年 Faiz 等人在《Emergency Medicine Journal》拆開院前時間，從症狀出現到決定求醫的中位數是九十二分鐘，佔整個院前延遲五成五；隔年同一組人用三百五十位病人再算一次，決定延遲佔到六成二。會縮短這一段的是症狀夠重、家裡有人同住、旁邊有人開口勸；而「本來就知道中風症狀」——衛教最倚賴的那個欄位——並沒有縮短決定時間。延遲最久的是症狀輕、一個人在家的那一種，而症狀輕恰恰是血栓溶解最有機會把功能保住的那一群。",
-  tag: '腦中風與腦血管 · 時事',
+  desc: "昨天上午礁溪溫泉馬拉松在雨裡開跑，一名六十歲男子在十公里組快到終點時倒下，現場摸不到呼吸心跳，壓胸加 AED 電擊之後心跳回來、送醫。幾家媒體的標題都收在同一個地方：CPR 救回一命。這句話沒錯，但它停的位置是心臟科的終點線。今年三月 Kim 等人在《JAMA》重清美國長距離路跑資料，兩千九百三十一萬名完賽者、一百七十六例比賽中心臟停止，發生率幾乎沒動（每十萬人零點五四到零點六零），但死亡率從零點三九掉到零點一九、少掉一半，功勞歸給旁人立刻壓胸加上 AED 幾分鐘內到位。少掉的那一半是死亡率；活下來的人分到另外一欄。二○○四年 Laver 等人在《Intensive Care Medicine》清點一間英國加護病房的紀錄，院外心臟停止組死亡者有六成七點七死於神經損傷，院內組只有兩成二點九。而腦壞得很挑：今年四月 Endisch 等人在《Resuscitation》把三百一十九例解剖切片分區評分，海馬迴平均一點八、新皮質一點四、腦幹零點九，海馬迴最重、腦幹最耐；一九八七年 Petito 等人在《Neurology》更早指出海馬迴的細胞死亡是在被救回來後那幾天裡慢慢完成的。所以後來留下的通常不是癱，是記不住——二○○九年 Moulaert 等人在《Resuscitation》的系統性回顧指出，院外心臟停止存活者的長期認知損傷大多集中在記憶。二○一五年 Hasselqvist-Ax 等人在《New England Journal of Medicine》用瑞典三萬零三百八十一例目擊案例算出，救護車到之前有人壓胸者三十天存活率一成零五、沒有的四%。壓胸真正維持的是腦血流。而答案要等三天：歐洲復甦協會二○二一年指引把預後評估的起點畫在心跳恢復後七十二小時。",
+  tag: '癲癇與意識障礙 · 時事',
 };
 const related = [
-  { out: '2026-12-12-stroke-decision-delay-silent-deficit.html', nav: '本篇', title: '「四點五小時內到院的只有兩成四」——腦中風學會前天把「休息一下就好」排在三大NG第一名，而這句話有一半是症狀' },
+  { out: '2026-12-13-cardiac-arrest-rosc-brain-outcome.html', nav: '本篇', title: '「CPR救回一命」——礁溪馬拉松昨天那則好消息只寫完前半句，而後半句是神經科在填' },
+  { out: '2026-12-12-stroke-decision-delay-silent-deficit.html', nav: '決定延遲', title: '「四點五小時內到院的只有兩成四」——腦中風學會前天把「休息一下就好」排在三大NG第一名，而這句話有一半是症狀' },
   { out: '2026-12-11-mystery-virus-rumor-fever-allodynia.html', nav: '網傳病毒', title: '「高燒不退、皮膚一碰就痛」——網傳新病毒昨天燒上社群，而這兩個症狀是你的腦子下的指令' },
-  { out: '2026-12-10-smell-test-dementia-earliest-sign.html', nav: '嗅覺測驗', title: '「比健忘早十年」——嗅覺那則新聞這幾天滾完台灣健康版，而解剖資料裡嗅球不是最先倒的那一張牌' },
-  { out: '2026-12-07-kidney-report-strain-vessel-brain.html', nav: '血壓達標', title: '「血壓達標的只有三成二」——腎病年報上週五攤開那張成績單，而腎臟和腦子用的是同一種承壓血管' },
-  { out: '2026-12-04-intracerebral-hemorrhage-surgery-decision.html', nav: '腦溢血', title: '「人在三總昏迷，正在等神經外科醫師」——孫淑媚昨晚那則求救貼文，而腦溢血最難的一關是刀該不該開' },
+  { out: '2026-12-03-minor-head-injury-conscious-not-clear.html', nav: '輕度頭傷', title: '輕微頭部外傷後「清醒」不等於「清楚」' },
+  { out: '2026-12-01-driving-licence-review-epilepsy-seizure-free-interval.html', nav: '癲癇換照', title: '駕照體檢新制與癲癇的無發作期' },
 ];
 
 function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
