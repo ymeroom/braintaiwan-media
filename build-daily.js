@@ -6,22 +6,22 @@ const path = require('path');
 const SRC  = path.join(__dirname, '_src');
 const OUT  = path.join(__dirname, 'posts');
 const SITE = 'https://media.braintaiwan.com';
-const DATE = '2026.12.13';
-const SERIES = '癲癇與意識障礙';
+const DATE = '2026.12.14';
+const SERIES = '飲食、酒精與神經毒性';
 
 const article = {
-  md:  '2026-12-13-cardiac-arrest-rosc-brain-outcome.md',
-  out: '2026-12-13-cardiac-arrest-rosc-brain-outcome.html',
+  md:  '2026-12-14-alcohol-use-disorder-brain-help-seeking.md',
+  out: '2026-12-14-alcohol-use-disorder-brain-help-seeking.html',
   title: '',
-  desc: "昨天上午礁溪溫泉馬拉松在雨裡開跑，一名六十歲男子在十公里組快到終點時倒下，現場摸不到呼吸心跳，壓胸加 AED 電擊之後心跳回來、送醫。幾家媒體的標題都收在同一個地方：CPR 救回一命。這句話沒錯，但它停的位置是心臟科的終點線。今年三月 Kim 等人在《JAMA》重清美國長距離路跑資料，兩千九百三十一萬名完賽者、一百七十六例比賽中心臟停止，發生率幾乎沒動（每十萬人零點五四到零點六零），但死亡率從零點三九掉到零點一九、少掉一半，功勞歸給旁人立刻壓胸加上 AED 幾分鐘內到位。少掉的那一半是死亡率；活下來的人分到另外一欄。二○○四年 Laver 等人在《Intensive Care Medicine》清點一間英國加護病房的紀錄，院外心臟停止組死亡者有六成七點七死於神經損傷，院內組只有兩成二點九。而腦壞得很挑：今年四月 Endisch 等人在《Resuscitation》把三百一十九例解剖切片分區評分，海馬迴平均一點八、新皮質一點四、腦幹零點九，海馬迴最重、腦幹最耐；一九八七年 Petito 等人在《Neurology》更早指出海馬迴的細胞死亡是在被救回來後那幾天裡慢慢完成的。所以後來留下的通常不是癱，是記不住——二○○九年 Moulaert 等人在《Resuscitation》的系統性回顧指出，院外心臟停止存活者的長期認知損傷大多集中在記憶。二○一五年 Hasselqvist-Ax 等人在《New England Journal of Medicine》用瑞典三萬零三百八十一例目擊案例算出，救護車到之前有人壓胸者三十天存活率一成零五、沒有的四%。壓胸真正維持的是腦血流。而答案要等三天：歐洲復甦協會二○二一年指引把預後評估的起點畫在心跳恢復後七十二小時。",
-  tag: '癲癇與意識障礙 · 時事',
+  desc: "前天衛福部辦了「2026 酒精使用障礙防治國際研討會」：全台推估至少十萬人酒精成癮，台灣戒酒暨酒癮防治中心從去年一月到今年十一月服務兩千一百四十七人，其中四成三是飲酒者的家屬、不是飲酒者本人，中心串聯全國一百三十三家酒癮治療機構，並宣布引進 CRAFT 家庭支持模式、明年起擴大推廣。那個四成三常被讀成「家人比較有病識感」或「當事人不肯面對」，但要撥出那通電話，動用的正好是被酒精改寫得最徹底的那幾組線路。Everitt 與 Robbins 二○一六年在《Annual Review of Psychology》指出，長期使用後控制權會從會算後果的前額葉—腹側紋狀體系統，交棒給背側紋狀體的習慣迴路，行為逐步脫離後果這個輸入。Le Berre 等人二○一七年在《Alcoholism: Clinical and Experimental Research》的回顧顯示，慢性酒精使用者受損的不只執行功能與記憶，後設記憶、社會認知與情緒辨識都在名單上——於是我們要求一個這幾項功能同時受損的人，用這幾項功能替自己叫救護車。腦的變化也不等診斷才開始：二○二二年 Daviet 等人在《Nature Communications》用英國生物資料庫三萬六千六百七十八位整體健康的中高齡受試者，發現平均每天只喝一到兩個單位就量得到腦結構差異。而這個季節最容易漏掉的是 Wernicke 腦病變：Harper 等人一九八六年在《Journal of Neurology, Neurosurgery and Psychiatry》清點一百三十一例解剖確診病例，生前記錄到完整三徵的只有一成六，完全沒有臨床徵象紀錄的有一成九。",
+  tag: '酒精與神經毒性 · 時事',
 };
 const related = [
-  { out: '2026-12-13-cardiac-arrest-rosc-brain-outcome.html', nav: '本篇', title: '「CPR救回一命」——礁溪馬拉松昨天那則好消息只寫完前半句，而後半句是神經科在填' },
-  { out: '2026-12-12-stroke-decision-delay-silent-deficit.html', nav: '決定延遲', title: '「四點五小時內到院的只有兩成四」——腦中風學會前天把「休息一下就好」排在三大NG第一名，而這句話有一半是症狀' },
-  { out: '2026-12-11-mystery-virus-rumor-fever-allodynia.html', nav: '網傳病毒', title: '「高燒不退、皮膚一碰就痛」——網傳新病毒昨天燒上社群，而這兩個症狀是你的腦子下的指令' },
-  { out: '2026-12-03-minor-head-injury-conscious-not-clear.html', nav: '輕度頭傷', title: '輕微頭部外傷後「清醒」不等於「清楚」' },
-  { out: '2026-12-01-driving-licence-review-epilepsy-seizure-free-interval.html', nav: '癲癇換照', title: '駕照體檢新制與癲癇的無發作期' },
+  { out: '2026-12-14-alcohol-use-disorder-brain-help-seeking.html', nav: '本篇', title: '「四成三的求助者是家屬」——衛福部前天攤開的酒癮數字裡，最難解釋的是那通電話為什麼不是本人打的' },
+  { out: '2026-11-21-carbon-monoxide-delayed-neuropsychiatric-sequelae.html', nav: '一氧化碳', title: '「十二起、一死四十八送醫」——消防署昨天把這波冷氣團的帳攤開，而一氧化碳最難纏的那一刀，落在出院兩週之後' },
+  { out: '2026-11-06-lidong-tonic-rice-wine-alcohol-brain.html', nav: '料理米酒', title: '「一元加購料理米酒」——立冬明天下午五點五十二分到，而那鍋燉滿一小時的酒還留著四分之一' },
+  { out: '2026-10-26-etomidate-space-oil-neurotoxicity.html', nav: '依托咪酯', title: '「僅次於K他命」——依托咪酯躍上學生接觸毒品第二名，而東台灣那批查扣煙油裡，八成七驗出它' },
+  { out: '2026-09-12-flunitrazepam-spiked-drink-amnesia.html', nav: 'FM2 斷片', title: '「小喝兩口就斷片」——水壺裡驗出的 FM2，被關掉的不是意識，是海馬迴的存檔鍵' },
 ];
 
 function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
