@@ -6,22 +6,22 @@ const path = require('path');
 const SRC  = path.join(__dirname, '_src');
 const OUT  = path.join(__dirname, 'posts');
 const SITE = 'https://media.braintaiwan.com';
-const DATE = '2026.12.14';
-const SERIES = '飲食、酒精與神經毒性';
+const DATE = '2026.12.15';
+const SERIES = '老化與大腦保健';
 
 const article = {
-  md:  '2026-12-14-alcohol-use-disorder-brain-help-seeking.md',
-  out: '2026-12-14-alcohol-use-disorder-brain-help-seeking.html',
+  md:  '2026-12-15-winter-tinnitus-central-gain.md',
+  out: '2026-12-15-winter-tinnitus-central-gain.html',
   title: '',
-  desc: "前天衛福部辦了「2026 酒精使用障礙防治國際研討會」：全台推估至少十萬人酒精成癮，台灣戒酒暨酒癮防治中心從去年一月到今年十一月服務兩千一百四十七人，其中四成三是飲酒者的家屬、不是飲酒者本人，中心串聯全國一百三十三家酒癮治療機構，並宣布引進 CRAFT 家庭支持模式、明年起擴大推廣。那個四成三常被讀成「家人比較有病識感」或「當事人不肯面對」，但要撥出那通電話，動用的正好是被酒精改寫得最徹底的那幾組線路。Everitt 與 Robbins 二○一六年在《Annual Review of Psychology》指出，長期使用後控制權會從會算後果的前額葉—腹側紋狀體系統，交棒給背側紋狀體的習慣迴路，行為逐步脫離後果這個輸入。Le Berre 等人二○一七年在《Alcoholism: Clinical and Experimental Research》的回顧顯示，慢性酒精使用者受損的不只執行功能與記憶，後設記憶、社會認知與情緒辨識都在名單上——於是我們要求一個這幾項功能同時受損的人，用這幾項功能替自己叫救護車。腦的變化也不等診斷才開始：二○二二年 Daviet 等人在《Nature Communications》用英國生物資料庫三萬六千六百七十八位整體健康的中高齡受試者，發現平均每天只喝一到兩個單位就量得到腦結構差異。而這個季節最容易漏掉的是 Wernicke 腦病變：Harper 等人一九八六年在《Journal of Neurology, Neurosurgery and Psychiatry》清點一百三十一例解剖確診病例，生前記錄到完整三徵的只有一成六，完全沒有臨床徵象紀錄的有一成九。",
-  tag: '酒精與神經毒性 · 時事',
+  desc: "昨天聯合報那篇中醫師談冬季「腦鳴」的衛教，把天冷腦鳴變大聲的原因排成並列的三條：周邊血管收縮、肩頸肌肉緊繃、睡不好加上夜深人靜時聲音更明顯。排在最後那條不是跟前兩條平起平坐的一項，它是另外兩條都得靠它才說得通的那一條。一九五三年 Heller 與 Bergman 把聽力正常、沒有耳鳴主訴的人請進無響室，絕大多數人報告聽見了聲音；二○二二年 Denys 等人在《Frontiers in Psychology》用七十八位受試者重做一次，約四分之三在四分鐘內聽見類似耳鳴的聲音——安靜不是產生那個聲音，只是把蓋住它的東西拿走。一九八一年 House 與 Brackmann 清點四百一十四例連同聽神經一起切除的聽神經瘤手術，術後只有約四成覺得耳鳴改善；另一組六十八例第八對腦神經切斷術中，術前有耳鳴的六十人裡改善的是四成五。把線剪掉，聲音還在。Shore、Roberts 與 Langguth 二○一六年在《Nature Reviews Neurology》整理出機制：耳蝸輸入一變少，中樞聽覺路徑會提高增益來補償，自發放電與神經元同步性上升，大腦把這份被放大的自發活動讀成一個聲音。而「聽力檢查正常」擋不住這件事——Schaette 與 McAlpine 二○一一年在《Journal of Neuroscience》發現聽力圖正常的耳鳴者聽性腦幹反應第一波振幅降低、第五波卻正常，中樞把缺掉的那一截補到檢查上看不出來。",
+  tag: '老化與大腦保健 · 時事',
 };
 const related = [
-  { out: '2026-12-14-alcohol-use-disorder-brain-help-seeking.html', nav: '本篇', title: '「四成三的求助者是家屬」——衛福部前天攤開的酒癮數字裡，最難解釋的是那通電話為什麼不是本人打的' },
-  { out: '2026-11-21-carbon-monoxide-delayed-neuropsychiatric-sequelae.html', nav: '一氧化碳', title: '「十二起、一死四十八送醫」——消防署昨天把這波冷氣團的帳攤開，而一氧化碳最難纏的那一刀，落在出院兩週之後' },
-  { out: '2026-11-06-lidong-tonic-rice-wine-alcohol-brain.html', nav: '料理米酒', title: '「一元加購料理米酒」——立冬明天下午五點五十二分到，而那鍋燉滿一小時的酒還留著四分之一' },
-  { out: '2026-10-26-etomidate-space-oil-neurotoxicity.html', nav: '依托咪酯', title: '「僅次於K他命」——依托咪酯躍上學生接觸毒品第二名，而東台灣那批查扣煙油裡，八成七驗出它' },
-  { out: '2026-09-12-flunitrazepam-spiked-drink-amnesia.html', nav: 'FM2 斷片', title: '「小喝兩口就斷片」——水壺裡驗出的 FM2，被關掉的不是意識，是海馬迴的存檔鍵' },
+  { out: '2026-12-15-winter-tinnitus-central-gain.html', nav: '本篇', title: '「天氣一冷，耳朵就嗡嗡響」——昨天那篇冬季腦鳴列了三個原因，而排在最後的「夜裡太安靜」才是整件事的機制' },
+  { out: '2026-11-23-aging-brain-nightly-wash-slow-waves.html', nav: '夜間清洗', title: '「睡覺時大腦會自己洗澡」——那套清洗系統真正倚賴的，是慢波把液體推進去的那一下' },
+  { out: '2026-12-10-smell-test-dementia-earliest-sign.html', nav: '嗅覺', title: '「比健忘早十年」——嗅覺那則新聞這幾天滾完台灣健康版，而解剖資料裡嗅球不是最先倒的那一張牌' },
+  { out: '2026-12-08-preschool-dilated-screening-amblyopia-critical-period.html', nav: '視覺關鍵期', title: '「一萬四千九百九十三個孩子點了散瞳藥水，一成四被標為疑似弱視」——健康台灣委員會今天下午談視力保健，而弱視那一欄算的不是眼睛' },
+  { out: '2026-11-22-backward-walking-fall-lucid-interval.html', nav: '倒退走', title: '「起初她還能一手掩面坐在地上」——竹縣體育場那八分鐘，和倒退走為什麼不是把走路倒過來播' },
 ];
 
 function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
