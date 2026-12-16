@@ -6,22 +6,22 @@ const path = require('path');
 const SRC  = path.join(__dirname, '_src');
 const OUT  = path.join(__dirname, 'posts');
 const SITE = 'https://media.braintaiwan.com';
-const DATE = '2026.12.15';
-const SERIES = '老化與大腦保健';
+const DATE = '2026.12.16';
+const SERIES = '神經免疫疾病';
 
 const article = {
-  md:  '2026-12-15-winter-tinnitus-central-gain.md',
-  out: '2026-12-15-winter-tinnitus-central-gain.html',
+  md:  '2026-12-16-nmosd-relapse-threshold.md',
+  out: '2026-12-16-nmosd-relapse-threshold.html',
   title: '',
-  desc: "昨天聯合報那篇中醫師談冬季「腦鳴」的衛教，把天冷腦鳴變大聲的原因排成並列的三條：周邊血管收縮、肩頸肌肉緊繃、睡不好加上夜深人靜時聲音更明顯。排在最後那條不是跟前兩條平起平坐的一項，它是另外兩條都得靠它才說得通的那一條。一九五三年 Heller 與 Bergman 把聽力正常、沒有耳鳴主訴的人請進無響室，絕大多數人報告聽見了聲音；二○二二年 Denys 等人在《Frontiers in Psychology》用七十八位受試者重做一次，約四分之三在四分鐘內聽見類似耳鳴的聲音——安靜不是產生那個聲音，只是把蓋住它的東西拿走。一九八一年 House 與 Brackmann 清點四百一十四例連同聽神經一起切除的聽神經瘤手術，術後只有約四成覺得耳鳴改善；另一組六十八例第八對腦神經切斷術中，術前有耳鳴的六十人裡改善的是四成五。把線剪掉，聲音還在。Shore、Roberts 與 Langguth 二○一六年在《Nature Reviews Neurology》整理出機制：耳蝸輸入一變少，中樞聽覺路徑會提高增益來補償，自發放電與神經元同步性上升，大腦把這份被放大的自發活動讀成一個聲音。而「聽力檢查正常」擋不住這件事——Schaette 與 McAlpine 二○一一年在《Journal of Neuroscience》發現聽力圖正常的耳鳴者聽性腦幹反應第一波振幅降低、第五波卻正常，中樞把缺掉的那一截補到檢查上看不出來。",
-  tag: '老化與大腦保健 · 時事',
+  desc: "十二月十二日，台灣小兒神經醫學會理事長、三軍總醫院小兒科部醫師陳錫洲對泛視神經脊髓炎的健保給付提了一個問題：以復發次數作為取得預防性治療的門檻是否合理，並建議優先研議降低這個次數、把兒童的長期治療效益納進評估。放在別的慢性神經疾病上這像是常見的給付鬆綁討論，但這個病有一個性質讓「等復發」的代價不一樣。多發性硬化症的失能有兩個來源——發作當下掉下來的那一截，以及沒發作的那幾年裡慢慢流失的功能，後者就是 PIRA 那條曲線；泛視神經脊髓炎沒有那條曲線。Siriratnam 等人二○二四年在《Neurology》用 MSBase 國際登錄資料庫清點水通道蛋白 4 抗體陽性病人，符合 PIRA 條件的只有七位、佔百分之二點五；Wingerchuk 等人二○○七年清點九十六位確診病人，依追蹤時間推算應有二十一人轉為續發進行型，實際只看到兩人。失能帳本只有一欄：發作那幾天。而扣在哪裡是固定的——一次視神經炎可能就是一隻眼睛的視力，一段縱貫好幾節的脊髓病灶可能就是走路和膀胱。Wingerchuk 等人一九九九年清點七十一位病人，復發型那四十八位的嚴重失能是階梯式累積上去的，三分之一死於呼吸衰竭；Kitley 等人二○一二年在《Brain》比對英國與日本一百零六位抗體陽性病人，英國那組首次發作更嚴重、復發更頻繁、追蹤時失能更重，即使更早用上免疫抑制劑。健保二○二三年十月一日納入的 satralizumab 與 inebilizumab，在第三期試驗裡把復發從四成三壓到兩成（SAkuraSky，風險比零點三八）、從三成九壓到一成二（N-MOmentum，風險比零點二七）。而二○一五年國際共識診斷標準只要求抗體陽性加一項核心臨床表現——診斷在第一次發作就結案了，給付卻還在等第二次。",
+  tag: '神經免疫疾病 · 時事',
 };
 const related = [
-  { out: '2026-12-15-winter-tinnitus-central-gain.html', nav: '本篇', title: '「天氣一冷，耳朵就嗡嗡響」——昨天那篇冬季腦鳴列了三個原因，而排在最後的「夜裡太安靜」才是整件事的機制' },
-  { out: '2026-11-23-aging-brain-nightly-wash-slow-waves.html', nav: '夜間清洗', title: '「睡覺時大腦會自己洗澡」——那套清洗系統真正倚賴的，是慢波把液體推進去的那一下' },
+  { out: '2026-12-16-nmosd-relapse-threshold.html', nav: '本篇', title: '「先復發兩次才算數」——兒科醫師上週對泛視神經脊髓炎給付的那句呼籲，動到的是一個把失能全押在發作當下的病' },
+  { out: '2026-12-15-winter-tinnitus-central-gain.html', nav: '冬季腦鳴', title: '「天氣一冷，耳朵就嗡嗡響」——昨天那篇冬季腦鳴列了三個原因，而排在最後的「夜裡太安靜」才是整件事的機制' },
   { out: '2026-12-10-smell-test-dementia-earliest-sign.html', nav: '嗅覺', title: '「比健忘早十年」——嗅覺那則新聞這幾天滾完台灣健康版，而解剖資料裡嗅球不是最先倒的那一張牌' },
-  { out: '2026-12-08-preschool-dilated-screening-amblyopia-critical-period.html', nav: '視覺關鍵期', title: '「一萬四千九百九十三個孩子點了散瞳藥水，一成四被標為疑似弱視」——健康台灣委員會今天下午談視力保健，而弱視那一欄算的不是眼睛' },
-  { out: '2026-11-22-backward-walking-fall-lucid-interval.html', nav: '倒退走', title: '「起初她還能一手掩面坐在地上」——竹縣體育場那八分鐘，和倒退走為什麼不是把走路倒過來播' },
+  { out: '2026-12-12-stroke-decision-delay-silent-deficit.html', nav: '中風時間窗', title: '「四點五小時內到院的只有兩成四」——腦中風學會前天把「休息一下就好」排在三大NG第一名，而這句話有一半是症狀' },
+  { out: '2026-12-14-alcohol-use-disorder-brain-help-seeking.html', nav: '酒癮求助', title: '「四成三的求助者是家屬」——衛福部前天攤開的酒癮數字裡，最難解釋的是那通電話為什麼不是本人打的' },
 ];
 
 function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
