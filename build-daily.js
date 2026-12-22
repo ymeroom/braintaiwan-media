@@ -6,22 +6,22 @@ const path = require('path');
 const SRC  = path.join(__dirname, '_src');
 const OUT  = path.join(__dirname, 'posts');
 const SITE = 'https://media.braintaiwan.com';
-const DATE = '2026.12.21';
-const SERIES = '動作障礙';
+const DATE = '2026.12.22';
+const SERIES = '頭部外傷';
 
 const article = {
-  md:  '2026-12-21-parkinson-genes-dbs-timing.md',
-  out: '2026-12-21-parkinson-genes-dbs-timing.html',
+  md:  '2026-12-22-abusive-head-trauma-infant-shaking.md',
+  out: '2026-12-22-abusive-head-trauma-infant-shaking.html',
   title: '',
-  desc: "十二月二十日報導臺大醫院巴金森症暨動作障礙中心接待菲律賓宿霧崇華醫院近二十人團隊來台兩天，全程觀摩一台在 O-arm 術中影像導引下進行的無框架深腦刺激術；該術式為台灣首創，近年每年手術量破百例，中心成立逾二十年，是亞洲少數獲美國巴金森基金會卓越中心認證的單位。行程另一站是基因醫學部實驗室，從檢體處理、定序分析看到遺傳諮詢。文章從這個組合切入：深腦刺激把電極放進視丘下核打斷基底核過度同步的放電，對震顫、僵硬、動作緩慢與異動症有效，卻救不回任何一顆多巴胺細胞，而不受影響的姿勢平衡、吞嚥與認知才決定長期生活樣貌。Schuepbach 等人二○一三年《New England Journal of Medicine》EARLYSTIM 試驗收二百五十一位平均五十二歲、病程七點五年、剛出現運動併發症的病人，兩年後 PDQ-39 在刺激組改善七點八分（百分之二十六）、藥物組惡化零點二分（百分之一），把手術時機往前挪了數年。Farrer 等人二○○七年《Parkinsonism & Related Disorders》指出 LRRK2 G2385R 是亞洲特有的祖源風險變異，病人帶因率百分之七點三到十、對照百分之三點六到五，勝算比二點二四；Wu 等人二○一三年《PLoS ONE》台灣五百七十三位病人對五百零三位對照，A 等位基因頻率百分之四點六對百分之二點一，勝算比二點二七。GBA 這條線則有兩篇打架的論文：Pal 等人二○二二年《Annals of Neurology》報告帶因又手術者 Mattis 量表每年多掉二點零二分，Loeffler 等人二○二六年同期刊報告符合一般適應症的 GBA1 帶因者有無手術差距僅每年負零點二四分 MoCA、無統計差別，真正預測失智的是術前視空間與執行功能分數。結尾落在報導裡那句「宿霧當地可近的基因檢測資源有限」。",
-  tag: '動作障礙 · 時事',
+  desc: "十二月二十日報導台南地檢署起訴一對領有保母證照的夫妻，受托未滿六個月的男嬰在送托第四天突然失去意識、呼吸急促，送醫發現顱內出血與雙側視網膜出血，醫院研判為他人外力造成的非意外傷害，最符合劇烈搖晃的旋轉加速減速傷害，傷勢含硬腦膜下出血、雙側視網膜出血與缺氧性病變，即「兒虐三合症」，檢方各求刑六年以上，全案仍在起訴階段。文章從機轉切入：撞擊是線性力、壞在著力點附近，搖晃是旋轉力，顱骨先停、腦組織還在轉，腦表面被扯離硬腦膜，橫跨兩層的橋靜脈整排剪斷，血攤在硬腦膜下又薄又廣；嬰兒頭重頸肌撐不住，甩動幅度全數傳進顱內。台灣兒科醫學會二○二一年《受虐性腦傷防治建議》指這類傷害常見於未滿三歲、以兩到四個月最多，所需力道極強，不會發生在一般逗弄。真正毀掉大範圍腦組織的常是搖晃伴隨的呼吸暫停與其後數分鐘缺氧。Maguire 等人二○○九年《Archives of Disease in Childhood》彙整十四份研究、一千六百五十五名兒童，呼吸暫停與視網膜出血最能區辨受虐與非受虐腦傷，顱骨骨折與頭頸瘀青反而偏向意外。Keenan 等人二○○三年《JAMA》估算兩歲前發生率每十萬人年十七點○例。Jenny 等人一九九九年《JAMA》一百七十三名受虐頭部外傷兒童中，五十四人（百分之三十一點二）曾就醫卻未被診斷，其中五人死亡。Barlow 等人二○○五年《Pediatrics》追蹤二十五名個案，百分之六十動作缺損、百分之六十四語言障礙、百分之五十二行為問題、百分之四十八視覺缺損、百分之二十癲癇。結尾落在漏診比例在白人兒童與完整家庭中更高這個細節。",
+  tag: '頭部外傷 · 時事',
 };
 const related = [
-  { out: '2026-12-21-parkinson-genes-dbs-timing.html', nav: '本篇', title: '「年破百例的那台刀」——菲律賓團隊跨海來台大看深腦刺激，行程裡卻排了一間基因實驗室' },
+  { out: '2026-12-22-abusive-head-trauma-infant-shaking.html', nav: '本篇', title: '「送托第四天」——台南那對保母的起訴書裡，決定性的線索不在頭皮上，在兩隻眼睛的視網膜' },
+  { out: '2026-12-21-parkinson-genes-dbs-timing.html', nav: '深腦刺激', title: '「年破百例的那台刀」——菲律賓團隊跨海來台大看深腦刺激，行程裡卻排了一間基因實驗室' },
   { out: '2026-12-20-local-zika-guillain-barre.html', nav: '本土茲卡', title: '「三度就醫才驗出來」——茲卡二十三年來第一次在台灣本土現蹤，而這個病最麻煩的部分是退燒之後才開始' },
   { out: '2026-12-19-adolescent-help-seeking-brain-timetable.html', nav: '青少年求助', title: '「願意找心理專業的不到百分之二」——國健署前天那份十九年追蹤裡，最難解釋的不是輕生念頭，是八成的孩子說自己想辦法' },
-  { out: '2026-12-18-cold-surge-hypothermia-brain.html', nav: '低溫與判斷力', title: '「空曠地區剩十度」——氣象署昨天把這波最冷標在週日深夜，而失溫最先壞掉的不是體溫，是判斷力' },
-  { out: '2026-12-17-self-bought-painkillers-moh.html', nav: '止痛藥天數', title: '「每五人就有一人搞不懂處方藥」——藥學會昨天那份調查談的是買藥管道，但止痛藥的麻煩跟你在哪裡買沒有關係' },
+  { out: '2026-12-03-minor-head-injury-conscious-not-clear.html', nav: '意識清楚', title: '「四個人送醫，意識都清楚」——田中代表會外昨天那場互毆，而「意識清楚」在急診只是起點，不是結論' },
 ];
 
 function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
