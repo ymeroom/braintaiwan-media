@@ -6,22 +6,22 @@ const path = require('path');
 const SRC  = path.join(__dirname, '_src');
 const OUT  = path.join(__dirname, 'posts');
 const SITE = 'https://media.braintaiwan.com';
-const DATE = '2026.12.22';
-const SERIES = '頭部外傷';
+const DATE = '2026.12.23';
+const SERIES = '意識障礙';
 
 const article = {
-  md:  '2026-12-22-abusive-head-trauma-infant-shaking.md',
-  out: '2026-12-22-abusive-head-trauma-infant-shaking.html',
+  md:  '2026-12-23-minimally-conscious-state-patient-autonomy.md',
+  out: '2026-12-23-minimally-conscious-state-patient-autonomy.html',
   title: '',
-  desc: "十二月二十日報導台南地檢署起訴一對領有保母證照的夫妻，受托未滿六個月的男嬰在送托第四天突然失去意識、呼吸急促，送醫發現顱內出血與雙側視網膜出血，醫院研判為他人外力造成的非意外傷害，最符合劇烈搖晃的旋轉加速減速傷害，傷勢含硬腦膜下出血、雙側視網膜出血與缺氧性病變，即「兒虐三合症」，檢方各求刑六年以上，全案仍在起訴階段。文章從機轉切入：撞擊是線性力、壞在著力點附近，搖晃是旋轉力，顱骨先停、腦組織還在轉，腦表面被扯離硬腦膜，橫跨兩層的橋靜脈整排剪斷，血攤在硬腦膜下又薄又廣；嬰兒頭重頸肌撐不住，甩動幅度全數傳進顱內。台灣兒科醫學會二○二一年《受虐性腦傷防治建議》指這類傷害常見於未滿三歲、以兩到四個月最多，所需力道極強，不會發生在一般逗弄。真正毀掉大範圍腦組織的常是搖晃伴隨的呼吸暫停與其後數分鐘缺氧。Maguire 等人二○○九年《Archives of Disease in Childhood》彙整十四份研究、一千六百五十五名兒童，呼吸暫停與視網膜出血最能區辨受虐與非受虐腦傷，顱骨骨折與頭頸瘀青反而偏向意外。Keenan 等人二○○三年《JAMA》估算兩歲前發生率每十萬人年十七點○例。Jenny 等人一九九九年《JAMA》一百七十三名受虐頭部外傷兒童中，五十四人（百分之三十一點二）曾就醫卻未被診斷，其中五人死亡。Barlow 等人二○○五年《Pediatrics》追蹤二十五名個案，百分之六十動作缺損、百分之六十四語言障礙、百分之五十二行為問題、百分之四十八視覺缺損、百分之二十癲癇。結尾落在漏診比例在白人兒童與完整家庭中更高這個細節。",
-  tag: '頭部外傷 · 時事',
+  desc: "立法院十二月二十二日三讀通過《病人自主權利法》部分條文修正案，共修正八條：醫療機構或醫師由原先「得」依預立醫療決定終止、撤除或不施行維持生命治療，改為「應」依其決定執行；配偶、親屬與醫療委任代理人不得代病人撤回或變更預立醫療決定；開放以電子文件簽署；無法執行時負協助轉診義務；並將「最低意識狀態」增列為適用的臨床條件。文章從這條最少被報導的改動切入：昏迷是腦幹上行網狀活化系統壞掉、眼睛閉著叫不醒；植物人狀態是覺醒回來、覺察沒有；最低意識狀態則只要求有明確但時有時無的覺察證據。Giacino 等人二○○二年《Neurology》的判定標準含依指令動作、視覺追視與對問題給出是否的手勢。Schnakers 等人二○○九年《BMC Neurology》收一百零三位意識障礙病人，臨床共識判為植物人狀態者中百分之四十一經 CRS-R 標準化評估實為最低意識狀態，誤判率十五年未改善。Bodien 等人二○二四年《New England Journal of Medicine》整理六個中心三百五十三人，床邊無法依指令反應的二百四十一人中有六十人（百分之二十五）在功能性磁振造影或腦波下測得認知動作分離；反方向的數字是床邊有反應的一百一十二人中僅四十三人（百分之三十八）影像測得到反應，影像測不到不能當作減分。病主法施行細則把不可逆轉之昏迷訂為腦部外傷超過六個月、非外傷超過三個月無恢復跡象，美國神經醫學會二○一八年意識障礙臨床指引卻建議以「慢性植物人狀態」並註明持續時間取代「永久性植物人狀態」。結尾落在「應」字寫進法條之後，判定本身有沒有被要求用標準化量表反覆做。",
+  tag: '意識障礙 · 時事',
 };
 const related = [
-  { out: '2026-12-22-abusive-head-trauma-infant-shaking.html', nav: '本篇', title: '「送托第四天」——台南那對保母的起訴書裡，決定性的線索不在頭皮上，在兩隻眼睛的視網膜' },
-  { out: '2026-12-21-parkinson-genes-dbs-timing.html', nav: '深腦刺激', title: '「年破百例的那台刀」——菲律賓團隊跨海來台大看深腦刺激，行程裡卻排了一間基因實驗室' },
-  { out: '2026-12-20-local-zika-guillain-barre.html', nav: '本土茲卡', title: '「三度就醫才驗出來」——茲卡二十三年來第一次在台灣本土現蹤，而這個病最麻煩的部分是退燒之後才開始' },
-  { out: '2026-12-19-adolescent-help-seeking-brain-timetable.html', nav: '青少年求助', title: '「願意找心理專業的不到百分之二」——國健署前天那份十九年追蹤裡，最難解釋的不是輕生念頭，是八成的孩子說自己想辦法' },
+  { out: '2026-12-23-minimally-conscious-state-patient-autonomy.html', nav: '本篇', title: '「最低意識狀態」——立法院昨天把這五個字寫進病主法，而它正是神經科最容易看錯的那一種病人' },
+  { out: '2026-12-13-cardiac-arrest-rosc-brain-outcome.html', nav: '心跳回來之後', title: '「CPR救回一命」——礁溪馬拉松昨天那則好消息只寫完前半句，而後半句是神經科在填' },
   { out: '2026-12-03-minor-head-injury-conscious-not-clear.html', nav: '意識清楚', title: '「四個人送醫，意識都清楚」——田中代表會外昨天那場互毆，而「意識清楚」在急診只是起點，不是結論' },
+  { out: '2026-12-01-driving-licence-review-epilepsy-seizure-free-interval.html', nav: '意識與駕照', title: '「視覺功能障礙、癲癇、中度以上失智列首波」——那條要駕駛人把駕照繳回去重審的法律，三十天後生效，而它看得見的人風險最低' },
+  { out: '2026-12-22-abusive-head-trauma-infant-shaking.html', nav: '受虐性腦傷', title: '「送托第四天」——台南那對保母的起訴書裡，決定性的線索不在頭皮上，在兩隻眼睛的視網膜' },
 ];
 
 function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
