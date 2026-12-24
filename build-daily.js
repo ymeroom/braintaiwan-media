@@ -6,21 +6,21 @@ const path = require('path');
 const SRC  = path.join(__dirname, '_src');
 const OUT  = path.join(__dirname, 'posts');
 const SITE = 'https://media.braintaiwan.com';
-const DATE = '2026.12.23';
-const SERIES = '意識障礙';
+const DATE = '2026.12.24';
+const SERIES = '周邊神經';
 
 const article = {
-  md:  '2026-12-23-minimally-conscious-state-patient-autonomy.md',
-  out: '2026-12-23-minimally-conscious-state-patient-autonomy.html',
+  md:  '2026-12-24-day-surgery-list-carpal-tunnel-decompression.md',
+  out: '2026-12-24-day-surgery-list-carpal-tunnel-decompression.html',
   title: '',
-  desc: "立法院十二月二十二日三讀通過《病人自主權利法》部分條文修正案，共修正八條：醫療機構或醫師由原先「得」依預立醫療決定終止、撤除或不施行維持生命治療，改為「應」依其決定執行；配偶、親屬與醫療委任代理人不得代病人撤回或變更預立醫療決定；開放以電子文件簽署；無法執行時負協助轉診義務；並將「最低意識狀態」增列為適用的臨床條件。文章從這條最少被報導的改動切入：昏迷是腦幹上行網狀活化系統壞掉、眼睛閉著叫不醒；植物人狀態是覺醒回來、覺察沒有；最低意識狀態則只要求有明確但時有時無的覺察證據。Giacino 等人二○○二年《Neurology》的判定標準含依指令動作、視覺追視與對問題給出是否的手勢。Schnakers 等人二○○九年《BMC Neurology》收一百零三位意識障礙病人，臨床共識判為植物人狀態者中百分之四十一經 CRS-R 標準化評估實為最低意識狀態，誤判率十五年未改善。Bodien 等人二○二四年《New England Journal of Medicine》整理六個中心三百五十三人，床邊無法依指令反應的二百四十一人中有六十人（百分之二十五）在功能性磁振造影或腦波下測得認知動作分離；反方向的數字是床邊有反應的一百一十二人中僅四十三人（百分之三十八）影像測得到反應，影像測不到不能當作減分。病主法施行細則把不可逆轉之昏迷訂為腦部外傷超過六個月、非外傷超過三個月無恢復跡象，美國神經醫學會二○一八年意識障礙臨床指引卻建議以「慢性植物人狀態」並註明持續時間取代「永久性植物人狀態」。結尾落在「應」字寫進法條之後，判定本身有沒有被要求用標準化量表反覆做。",
-  tag: '意識障礙 · 時事',
+  desc: "衛福部十二月二十三日在立法院總預算審查中表示，已盤點七十一項手術，明年擬推「當日住院手術」給付：當天報到、手術後當天或隔天中午前出院也比照住院，採 DRG 包裹式給付，術式資料已送交金管會，目的之一是解決舊型醫療險「不住院不理賠」的爭議。健保署長陳亮妤指出七十一項中四十六項符合，其中十七項不必另設適應症門檻，含乳房腫瘤切除、大腸息肉切除、子宮鏡手術；立委王正旭提案凍結衛福部五十萬元預算，要求三個月內提出書面報告。文章從這則政策新聞切入神經科最常見的周邊神經夾擠：腕隧道症候群。Padua 等人二○一六年《The Lancet Neurology》回顧指其為全世界最常見的周邊神經夾擠；Atroshi 等人一九九九年《JAMA》瑞典社區研究中，臨床檢查加神經傳導檢查雙重確認的盛行率為百分之二點七。夜間麻醒與甩手緩解來自睡眠中手腕屈曲使腕隧道壓力上升、正中神經血流受阻；大魚際肌萎縮代表運動軸突已經喪失。Bland 二○○一年《Muscle & Nerve》分析顯示術前神經傳導檢查結果是預測手術成效最強的單一因子，中度異常者預後優於極重度異常者，病程較長為獨立不良預後因子。Gerritsen 等人二○○二年《JAMA》隨機試驗收一百七十六人，手術組與夜間副木組三個月成功率百分之八十比百分之五十四、十八個月百分之九十比百分之七十五，副木組十八個月內有百分之四十一仍接受手術；Cochrane 二○二四年更新的回顧則認為六至十二個月手術可能優於副木，但與類固醇注射相比證據不確定。結尾落在從半夜第一次麻醒到被安排神經傳導檢查，中間究竟隔了幾個月。",
+  tag: '周邊神經 · 時事',
 };
 const related = [
-  { out: '2026-12-23-minimally-conscious-state-patient-autonomy.html', nav: '本篇', title: '「最低意識狀態」——立法院昨天把這五個字寫進病主法，而它正是神經科最容易看錯的那一種病人' },
-  { out: '2026-12-13-cardiac-arrest-rosc-brain-outcome.html', nav: '心跳回來之後', title: '「CPR救回一命」——礁溪馬拉松昨天那則好消息只寫完前半句，而後半句是神經科在填' },
-  { out: '2026-12-03-minor-head-injury-conscious-not-clear.html', nav: '意識清楚', title: '「四個人送醫，意識都清楚」——田中代表會外昨天那場互毆，而「意識清楚」在急診只是起點，不是結論' },
-  { out: '2026-12-01-driving-licence-review-epilepsy-seizure-free-interval.html', nav: '意識與駕照', title: '「視覺功能障礙、癲癇、中度以上失智列首波」——那條要駕駛人把駕照繳回去重審的法律，三十天後生效，而它看得見的人風險最低' },
+  { out: '2026-12-24-day-surgery-list-carpal-tunnel-decompression.html', nav: '本篇', title: '「當天報到、隔天中午前出院」——衛福部昨天盤點完七十一項當日住院手術，而神經被壓住的時候，真正在跑的那個計時器算的不是住院天數' },
+  { out: '2026-11-30-prolonged-sitting-lumbar-disc-peroneal-nerve.html', nav: '久坐與神經', title: '「每天坐超過十一小時，死亡風險飆四成」——今天又被推上版面的那個數字，量的是死亡，不是你的腰' },
+  { out: '2026-09-24-text-neck-cervical-radiculopathy.html', nav: '頸椎神經根', title: '「等於在脖子上掛了一個五歲小孩」——二十七公斤那個數字被轉了一整週，而診間真正在數的是哪一根手指在麻' },
+  { out: '2026-12-23-minimally-conscious-state-patient-autonomy.html', nav: '最低意識狀態', title: '「最低意識狀態」——立法院昨天把這五個字寫進病主法，而它正是神經科最容易看錯的那一種病人' },
   { out: '2026-12-22-abusive-head-trauma-infant-shaking.html', nav: '受虐性腦傷', title: '「送托第四天」——台南那對保母的起訴書裡，決定性的線索不在頭皮上，在兩隻眼睛的視網膜' },
 ];
 
