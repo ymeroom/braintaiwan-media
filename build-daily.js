@@ -6,22 +6,22 @@ const path = require('path');
 const SRC  = path.join(__dirname, '_src');
 const OUT  = path.join(__dirname, 'posts');
 const SITE = 'https://media.braintaiwan.com';
-const DATE = '2026.12.24';
-const SERIES = '周邊神經';
+const DATE = '2026.12.25';
+const SERIES = '中風預防與飲食';
 
 const article = {
-  md:  '2026-12-24-day-surgery-list-carpal-tunnel-decompression.md',
-  out: '2026-12-24-day-surgery-list-carpal-tunnel-decompression.html',
+  md:  '2026-12-25-low-fruit-intake-ischemic-stroke-potassium.md',
+  out: '2026-12-25-low-fruit-intake-ischemic-stroke-potassium.html',
   title: '',
-  desc: "衛福部十二月二十三日在立法院總預算審查中表示，已盤點七十一項手術，明年擬推「當日住院手術」給付：當天報到、手術後當天或隔天中午前出院也比照住院，採 DRG 包裹式給付，術式資料已送交金管會，目的之一是解決舊型醫療險「不住院不理賠」的爭議。健保署長陳亮妤指出七十一項中四十六項符合，其中十七項不必另設適應症門檻，含乳房腫瘤切除、大腸息肉切除、子宮鏡手術；立委王正旭提案凍結衛福部五十萬元預算，要求三個月內提出書面報告。文章從這則政策新聞切入神經科最常見的周邊神經夾擠：腕隧道症候群。Padua 等人二○一六年《The Lancet Neurology》回顧指其為全世界最常見的周邊神經夾擠；Atroshi 等人一九九九年《JAMA》瑞典社區研究中，臨床檢查加神經傳導檢查雙重確認的盛行率為百分之二點七。夜間麻醒與甩手緩解來自睡眠中手腕屈曲使腕隧道壓力上升、正中神經血流受阻；大魚際肌萎縮代表運動軸突已經喪失。Bland 二○○一年《Muscle & Nerve》分析顯示術前神經傳導檢查結果是預測手術成效最強的單一因子，中度異常者預後優於極重度異常者，病程較長為獨立不良預後因子。Gerritsen 等人二○○二年《JAMA》隨機試驗收一百七十六人，手術組與夜間副木組三個月成功率百分之八十比百分之五十四、十八個月百分之九十比百分之七十五，副木組十八個月內有百分之四十一仍接受手術；Cochrane 二○二四年更新的回顧則認為六至十二個月手術可能優於副木，但與類固醇注射相比證據不確定。結尾落在從半夜第一次麻醒到被安排神經傳導檢查，中間究竟隔了幾個月。",
-  tag: '周邊神經 · 時事',
+  desc: "台灣媒體十二月二十四日同日轉載《The Lancet Public Health》十二月十五日線上刊出的全球疾病負擔飲食風險分析：二○四個國家與地區、十五項飲食因子、一九九○到二○二三年，二十五歲以上成人有七百三十四萬人死亡可歸因於飲食，占全死因百分之十三點八，損失一億八千六百萬健康生命年；水果攝取不足以四千七百九十萬年居首，鈉過量三千八百三十萬年、全穀不足三千一百七十萬年次之。文章先拆解這個第一名的算法——參考攝取量為每日三百四十五公克水果，二○二三年達標成人不到百分之一，缺口乘上人口才把水果推上榜首，而研究團隊自陳那是參考值而非個人建議量。接著指出該報告評為三顆星、證據最強的少數關係之一，是蔬果攝取較高與缺血性腦中風風險較低，比水果與缺血性心臟病那條（相對風險 0.81，95% CI 0.70–0.95）更穩。機制走鉀與血壓：He 等人二○○六年《The Lancet》統合分析收八篇研究、九個世代、二十五萬七千五百五十一人、四千九百一十七次中風事件，每日三到五份者中風發生率低百分之十一、超過五份者低百分之二十六；Aburto 等人二○一三年《BMJ》回顧顯示增加鉀攝取使高血壓者收縮壓降三點四九毫米汞柱、與中風風險低百分之二十四相關。最接近因果的一筆是 Neal 等人二○二一年《New England Journal of Medicine》的 SSaSS 試驗：中國六百村、兩萬零九百九十五人、平均追蹤四點七四年，含鉀代鹽組中風發生率比值 0.86（95% CI 0.77–0.96），但服用保鉀利尿劑、鉀補充劑或有嚴重腎臟病者一開始就被排除。台灣對照：腦血管疾病為二○二五年第四大死因、死亡一萬兩千四百二十五人；國健署二○一七至二○二○年調查中，七至四十四歲男女與七十五歲以上族群每日水果達兩份的達標率都不到一成。結尾落在這個第一名有多少來自效果、多少來自沒人做到。",
+  tag: '中風預防 · 時事',
 };
 const related = [
-  { out: '2026-12-24-day-surgery-list-carpal-tunnel-decompression.html', nav: '本篇', title: '「當天報到、隔天中午前出院」——衛福部昨天盤點完七十一項當日住院手術，而神經被壓住的時候，真正在跑的那個計時器算的不是住院天數' },
-  { out: '2026-11-30-prolonged-sitting-lumbar-disc-peroneal-nerve.html', nav: '久坐與神經', title: '「每天坐超過十一小時，死亡風險飆四成」——今天又被推上版面的那個數字，量的是死亡，不是你的腰' },
-  { out: '2026-09-24-text-neck-cervical-radiculopathy.html', nav: '頸椎神經根', title: '「等於在脖子上掛了一個五歲小孩」——二十七公斤那個數字被轉了一整週，而診間真正在數的是哪一根手指在麻' },
-  { out: '2026-12-23-minimally-conscious-state-patient-autonomy.html', nav: '最低意識狀態', title: '「最低意識狀態」——立法院昨天把這五個字寫進病主法，而它正是神經科最容易看錯的那一種病人' },
-  { out: '2026-12-22-abusive-head-trauma-infant-shaking.html', nav: '受虐性腦傷', title: '「送托第四天」——台南那對保母的起訴書裡，決定性的線索不在頭皮上，在兩隻眼睛的視網膜' },
+  { out: '2026-12-25-low-fruit-intake-ischemic-stroke-potassium.html', nav: '本篇', title: '「水果吃不夠，排在吃太鹹前面」——昨天刷了一整天的那張飲食排行榜，證據最硬的一條線其實通到腦子裡' },
+  { out: '2026-12-12-stroke-decision-delay-silent-deficit.html', nav: '中風延遲就醫', title: '「四點五小時內到院的只有兩成四」——腦中風學會前天把「休息一下就好」排在三大NG第一名，而這句話有一半是症狀' },
+  { out: '2026-10-10-homocysteine-stroke-cognition.html', nav: '血管危險因子', title: '「健檢別只看紅字」——醫師點的第五項指標不在三高裡，而它同時連著中風和腦萎縮' },
+  { out: '2026-12-14-alcohol-use-disorder-brain-help-seeking.html', nav: '飲食與腦', title: '「四成三的求助者是家屬」——衛福部前天攤開的酒癮數字裡，最難解釋的是那通電話為什麼不是本人打的' },
+  { out: '2026-11-06-lidong-tonic-rice-wine-alcohol-brain.html', nav: '節慶飲食', title: '「一元加購料理米酒」——立冬明天下午五點五十二分到，而那鍋燉滿一小時的酒還留著四分之一' },
 ];
 
 function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
