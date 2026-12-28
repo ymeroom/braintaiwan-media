@@ -6,21 +6,21 @@ const path = require('path');
 const SRC  = path.join(__dirname, '_src');
 const OUT  = path.join(__dirname, 'posts');
 const SITE = 'https://media.braintaiwan.com';
-const DATE = '2026.12.27';
-const SERIES = '失智新藥與用藥安全';
+const DATE = '2026.12.28';
+const SERIES = '精神症狀與神經';
 
 const article = {
-  md:  '2026-12-27-dementia-drug-aria-adr-reports.md',
-  out: '2026-12-27-dementia-drug-aria-adr-reports.html',
+  md:  '2026-12-28-antidepressant-response-memory-bias-brain.md',
+  out: '2026-12-28-antidepressant-response-memory-bias-brain.html',
   title: '',
-  desc: "聯合報十二月二十六日獨家揭露食藥署統計：兩款早期阿茲海默症抗類澱粉新藥在台上市一年半、逾五百人使用，累計六十五件疑似藥物不良反應通報，其中五十二件為嚴重不良反應、兩件死亡通報。欣智樂（Kisunla，donanemab）自一一四年四月至二〇二六年十二月十日四十九件，含四十三件嚴重與兩件死亡；樂意保（Leqembi，lecanemab）自一一四年三月至十二月十一日十六件、九件嚴重、無死亡。兩件死亡一件因用藥時序與併用藥品資料不全無法判定關聯，另一件仍在評估。文章先解釋通報內容為何不陌生：抗類澱粉單株抗體清除堆在小動脈管壁上的 β 類澱粉斑塊時，血管壁一度鬆動、通透性上升，水滲出即影像上的 ARIA-E，紅血球漏出即 ARIA-H。試驗數字本來就不低——CLARITY AD 一千七百九十五人中 lecanemab 組 ARIA-E 百分之十二點六、安慰劑組百分之一點七、有症狀者百分之二點八；TRAILBLAZER-ALZ 2 的 donanemab 組八百五十三人 ARIA-E 百分之二十四、嚴重約百分之一點五、治療相關死亡三例（安慰劑組一例）。風險並非平均分配：Zimmer 等人二〇二五年《JAMA Neurology》次級分析顯示 APOE ε4 同合子 ARIA-E 達百分之四十一點七至四十二點一、異合子百分之二十一點五至二十四點一、非帶因者百分之十一至十四點八，同合子勝算比 4.57（95% CI 3.27–6.39），另三個強預測因子為基線類澱粉負荷較高、基線已有微出血、清除速度較快，事件多落在前三次輸注內。最後指出六十五件算高或低無法回答的原因不在醫學：兩款藥全自費、療程約一百五十萬元、未納健保因而沒有官方用量統計，「逾五百人」為推估，被動通報系統的分子也不完整，不完整的分子配上只能估的分母算不出發生率。結尾落在藥的安全性有多少取決於藥本身、有多少取決於監測跟不跟得上。",
-  tag: '失智新藥與用藥安全 · 時事',
+  desc: "科技新報十二月二十六日轉載一份美國腦造影研究，中文標題下在「從大腦連結找線索，盼減少憂鬱症用藥試錯」。原始論文十一月二十七日刊於《Translational Psychiatry》，Castro、Ballard、Ferguson 與 Leal 找來一百多位正在服用抗憂鬱藥的受試者，分成自覺有效與自覺效果有限兩群，在高解析度功能性磁振造影下執行情緒性記憶辨認作業：判斷下一張圖是剛看過的、是很像但不一樣的、還是全新的。有效那群人在處理負面圖片時，海馬迴與杏仁核一起活化的程度明顯較強，杏仁核對負面刺激反應較弱、對正面刺激反應較強；不同作用機轉的藥在這兩個區域留下的樣子也不同。文章解釋那個「很像但不一樣」的作業為何關鍵：海馬迴深處的齒狀迴負責把相似經驗分開存放，要分得開就得把細節存進去，存得越細越容易被原封不動叫回來。同一組人二〇二三年在《Frontiers in Human Neuroscience》做過行為版本：二十一位自覺用藥有效者對負面材料的細節辨認變弱、對中性材料變強，二十七位效果有限者相反；控制當下憂鬱分數與藥物種類後，「自覺有效」仍是負向記憶偏誤降低最強的預測因子。藥有效時被調整的是大腦願意花多少解析度去存一件不愉快的事。台灣端則引遠見十一月三十日整理的健保署統計：二〇二五年逾一百八十萬人用過抗憂鬱藥、比十年前多五成、用藥比率從每二十人一位升到每十三人一位，而這不等於一百八十萬人都罹患憂鬱症。最難熬也最沒有工具的是服藥後等待療效的那段期間，目前判斷有效與否主要仍靠自述與量表。文末列出研究限制：橫斷面設計無法分辨線路是因還是果、受試者僅一百多位、使用研究等級掃描、分組依據為受試者自覺改善而非雙盲反應率。",
+  tag: '精神症狀與神經 · 時事',
 };
 const related = [
-  { out: '2026-12-27-dementia-drug-aria-adr-reports.html', nav: '本篇', title: '「六十五件通報、兩件死亡」——失智新藥的這張成績單昨天攤開，最難回答的卻不是分子，是分母' },
-  { out: 'lecanemab-amyloid-taiwan.html', nav: '抗類澱粉治療', title: '清掉斑塊的那一刻，神經元還在嗎' },
-  { out: '2026-12-10-smell-test-dementia-earliest-sign.html', nav: '早期偵測', title: '「比健忘早十年」——嗅覺那則新聞這幾天滾完台灣健康版，而解剖資料裡嗅球不是最先倒的那一張牌' },
-  { out: 'karyoptosis-alzheimer-brain-2026.html', nav: '病理機轉', title: '蛋白質垃圾堆滿了，細胞核就碎掉了——阿茲海默神經元之死的新答案' },
+  { out: '2026-12-28-antidepressant-response-memory-bias-brain.html', nav: '本篇', title: '「為什麼同一種藥有人有效、有人沒效」——前天刷過台灣科技版的那份腦造影，把答案指向大腦怎麼記住壞事' },
+  { out: '2026-11-01-anxiety-symptom-code-vs-disorder-brain.html', nav: '症狀與診斷', title: '「焦慮症狀多了兩百八十六趴，焦慮症卻幾乎沒動」——挪威三百七十二萬份病歷裡漲上去的是那個編碼，而大腦從來沒有那條線' },
+  { out: '2026-08-30-depression-somatic-symptoms-neurology.html', nav: '憂鬱與神經科', title: '先掛到神經內科的那種憂鬱——十四個國家的門診資料裡，七成的人開口講的是身體' },
+  { out: '2026-12-19-adolescent-help-seeking-brain-timetable.html', nav: '求助與大腦', title: '「願意找心理專業的不到百分之二」——國健署前天那份十九年追蹤裡，最難解釋的不是輕生念頭，是八成的孩子說自己想辦法' },
 ];
 
 function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
