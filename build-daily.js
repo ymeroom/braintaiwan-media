@@ -6,21 +6,21 @@ const path = require('path');
 const SRC  = path.join(__dirname, '_src');
 const OUT  = path.join(__dirname, 'posts');
 const SITE = 'https://media.braintaiwan.com';
-const DATE = '2026.12.30';
-const SERIES = '睡眠與大腦';
+const DATE = '2026.12.31';
+const SERIES = '頭部外傷與腦震盪';
 
 const article = {
-  md:  '2026-12-30-countdown-all-nighter-sleep-deprivation-brain.md',
-  out: '2026-12-30-countdown-all-nighter-sleep-deprivation-brain.html',
+  md:  '2026-12-31-new-year-crowd-fall-head-injury.md',
+  out: '2026-12-31-new-year-crowd-fall-head-injury.html',
   title: '',
-  desc: "昨天民視、中時、東森幾乎同時轉了同一份跨年保命清單：胸腔暨重症科醫師黃軒提醒，跨年夜到元旦清晨是急診高峰，低溫、熬夜、飲酒疊在一起會讓心血管吃不消，糖尿病患者空腹喝酒還可能在睡著以後掉進延遲性低血糖。五點裡前四點講酒、藥、保暖和吃幾分飽，第五點只有一句「累了就休息，不要為了倒數硬撐一整夜」——那一句最短，卻是唯一一條收件人在腦子裡的。二〇一三年 Xie 等人在《Science》把螢光示蹤劑打進小鼠腦子，睡著時細胞間的空隙撐開大約六成，間質液對流變快，β類澱粉蛋白被清掉的速度約為清醒時的兩倍；睡覺關掉的是白天那一班，開起來的是夜班的清潔工。二〇一八年 Shokri-Kojori 等人在《PNAS》用正子斷層掃描掃了二十位健康成人各兩次，只熬一個晚上，右側海馬迴和視丘的 β類澱粉蛋白訊號就上升約百分之五——一個晚上不會讓人失智，這是一次掃描不是判決書，但它量到了方向。更麻煩的是自評：二〇〇三年 Van Dongen 等人在《Sleep》讓受試者連續十四天只躺四、六或八小時，注意力失誤隨累積清醒時間幾乎線性往上長，他們自己給的睏倦分數卻只爬了一點點，表現一路掉、自覺幾乎不動。真正危險的那段路在倒數之後：一九九七年 Dawson 與 Reid 在《Nature》算出持續清醒十七小時的認知動作表現相當於血中酒精濃度百分之零點零五，二十四小時相當於百分之零點一；晚上七點出門、凌晨一點散場剛好十八小時。二〇〇二年 Connor 等人在《BMJ》用奧克蘭五百七十一位嚴重車禍駕駛對上五百八十八位路邊隨機攔下的駕駛，自承開車想睡的風險是八點二倍，凌晨兩點到五點開車的是五點六倍——散場回家那段路，兩個條件同時成立，而那一晚沒喝酒卻熬了整夜的駕駛，身上並沒有任何一個數字可以被測出來。",
-  tag: '睡眠與大腦 · 時事',
+  desc: "台北市衛生局十二月二十八日公布今晚的醫療整備：跨年晚會預估二十萬人，市府前廣場周邊設八處醫護站、兩組機動巡檢救護人力、九部救護車待命，醫管科科長吳岱穎說現場最常見的傷病是外傷，其次才是頭暈、頭痛。擦傷會自己好，麻煩的是同一個動作可能同時送出另一張不在皮膚上的帳單。二〇〇七年 Helbing、Johansson 與 Al-Abideen 在《Physical Review E》逐格分析麥加朝聖踩踏事件錄影，看到的不是「大家一起往前衝」，而是三段轉變：人群先像水一樣順著流，密度再高變成走走停停的波，最後進入「人群亂流」——人被前後左右推著亂晃，位移方向不再由自己決定。在亂流裡你的重心是別人給的，手伸不出去、腳也跨不出去，能先著地的就剩頭和肩膀。而沒昏倒不等於沒有腦震盪：二〇一五年 Marshall 等人在《Injury Epidemiology》追蹤八千九百零五名高中與大學運動員，記錄到的腦震盪裡只有約百分之九失去意識；二〇二三年《British Journal of Sports Medicine》第六版國際運動腦震盪共識也把「可以完全沒有意識喪失」寫進定義，要盯的是撞擊後幾分鐘到幾小時冒出來的頭痛、噁心、畏光畏聲、反應變慢與記不起經過。跨年夜這些症狀每一項都長得像別的東西。二〇〇一年 Stiell 等人在《The Lancet》發表的加拿大頭部電腦斷層準則則列出不該等到天亮的條件：撞擊後兩小時意識未回到完全清醒、疑似開放性或凹陷性顱骨骨折、顱底骨折徵象、嘔吐兩次以上、年齡六十五歲以上，以及想不起撞擊前三十分鐘的事與危險的受傷機轉。",
+  tag: '頭部外傷 · 時事',
 };
 const related = [
-  { out: '2026-12-30-countdown-all-nighter-sleep-deprivation-brain.html', nav: '本篇', title: '「累了就休息，別為倒數硬撐」——昨天那份跨年保命清單的第五點最短，而它量在腦子裡的代價算得最清楚' },
-  { out: '2026-12-09-sleep-duration-u-curve-organ-age.html', nav: '睡多久才對', title: '「別超過8小時」——昨天那批標題全壓在 U 型曲線右邊那隻腳，而那隻腳在原始論文裡是一條病徵' },
-  { out: '2026-09-22-sleep-glymphatic-dementia-risk.html', nav: '腦部清除系統', title: '「好眠存能量」——失智症月的主題今年押在睡眠，而幫大腦沖水的那套管路只在你睡著時全開' },
-  { out: '2026-10-13-sleeping-pill-five-hundred-million-bbti.html', nav: '失眠與用藥', title: '「平均每天一百三十八萬顆」——安眠藥用量首破五億顆那天，醫界端出的替代方案不是另一顆藥' },
+  { out: '2026-12-31-new-year-crowd-fall-head-injury.html', nav: '本篇', title: '「現場最多的是外傷」——北市衛生局為今晚二十萬人備了八站醫護，而跌倒那一下最該護住的不是手肘' },
+  { out: '2026-12-03-minor-head-injury-conscious-not-clear.html', nav: '意識清楚', title: '「四個人送醫，意識都清楚」——田中代表會外昨天那場互毆，而「意識清楚」在急診只是起點，不是結論' },
+  { out: '2026-11-22-backward-walking-fall-lucid-interval.html', nav: '清醒期', title: '「起初她還能一手掩面坐在地上」——竹縣體育場那八分鐘，和倒退走為什麼不是把走路倒過來播' },
+  { out: '2026-10-21-chronic-subdural-hematoma-delayed.html', nav: '慢性血腫', title: '「當下看起來沒事」——那顆幾週後才長出症狀的血腫，病歷上只有五成九查得到撞擊' },
 ];
 
 function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
