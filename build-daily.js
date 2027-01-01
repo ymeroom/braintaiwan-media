@@ -6,21 +6,21 @@ const path = require('path');
 const SRC  = path.join(__dirname, '_src');
 const OUT  = path.join(__dirname, 'posts');
 const SITE = 'https://media.braintaiwan.com';
-const DATE = '2026.12.31';
-const SERIES = '頭部外傷與腦震盪';
+const DATE = '2027.01.01';
+const SERIES = '動作障礙與神經退化';
 
 const article = {
-  md:  '2026-12-31-new-year-crowd-fall-head-injury.md',
-  out: '2026-12-31-new-year-crowd-fall-head-injury.html',
+  md:  '2027-01-01-huntington-microglia-cd22-brake.md',
+  out: '2027-01-01-huntington-microglia-cd22-brake.html',
   title: '',
-  desc: "台北市衛生局十二月二十八日公布今晚的醫療整備：跨年晚會預估二十萬人，市府前廣場周邊設八處醫護站、兩組機動巡檢救護人力、九部救護車待命，醫管科科長吳岱穎說現場最常見的傷病是外傷，其次才是頭暈、頭痛。擦傷會自己好，麻煩的是同一個動作可能同時送出另一張不在皮膚上的帳單。二〇〇七年 Helbing、Johansson 與 Al-Abideen 在《Physical Review E》逐格分析麥加朝聖踩踏事件錄影，看到的不是「大家一起往前衝」，而是三段轉變：人群先像水一樣順著流，密度再高變成走走停停的波，最後進入「人群亂流」——人被前後左右推著亂晃，位移方向不再由自己決定。在亂流裡你的重心是別人給的，手伸不出去、腳也跨不出去，能先著地的就剩頭和肩膀。而沒昏倒不等於沒有腦震盪：二〇一五年 Marshall 等人在《Injury Epidemiology》追蹤八千九百零五名高中與大學運動員，記錄到的腦震盪裡只有約百分之九失去意識；二〇二三年《British Journal of Sports Medicine》第六版國際運動腦震盪共識也把「可以完全沒有意識喪失」寫進定義，要盯的是撞擊後幾分鐘到幾小時冒出來的頭痛、噁心、畏光畏聲、反應變慢與記不起經過。跨年夜這些症狀每一項都長得像別的東西。二〇〇一年 Stiell 等人在《The Lancet》發表的加拿大頭部電腦斷層準則則列出不該等到天亮的條件：撞擊後兩小時意識未回到完全清醒、疑似開放性或凹陷性顱骨骨折、顱底骨折徵象、嘔吐兩次以上、年齡六十五歲以上，以及想不起撞擊前三十分鐘的事與危險的受傷機轉。",
-  tag: '頭部外傷 · 時事',
+  desc: "中央研究院十二月三十日公布一項亨丁頓舞蹈症研究：生物醫學科學研究所陳儀莊與生物化學研究所安形高志的團隊發現，病人腦中負責清理廢物的微膠細胞，表面的 CD22 分子變多，清除能力跟著下降，論文刊在《Molecular Neurodegeneration》。媒體的標題是「大腦的清道夫罷工」，但清道夫沒有偷懶，是有人在牠身上踩了煞車。一九九三年跨國團隊在《Cell》找到第四號染色體上的 IT15 基因，CAG 重複超過四十次就會發病，自體顯性，孩子各有一半機率；發病多在三十到五十歲，最早的徵兆常不是抖，而是手指、嘴角、肩膀多出來的小動作。Chen 與 Lai 用健保資料庫查二〇〇〇到二〇〇七年，八年間全台一百八十二人，二〇〇七年盛行率每十萬人零點四二。CD22 坐在微膠細胞表面，訊號接上就把吞噬踩慢：二〇一九年 Pluvinage 等人在《Nature》發現老鼠一老 CD22 就變多、吞噬變差，用抗體擋下來之後清除髓鞘碎片的能力與認知測驗都回升。中研院這次在病人腦組織與模式小鼠看到同樣的 CD22 上升，推手是長期氧化壓力，而突變的亨丁頓蛋白還會壓低星狀膠細胞生產那種把 CD22 收下來的醣分子。剔掉 CD22 基因的小鼠轉棒撐得比較久、蛋白堆積與腦萎縮都減輕，但這些結果全來自小鼠，而煞車存在本身是有理由的。",
+  tag: '動作障礙 · 時事',
 };
 const related = [
-  { out: '2026-12-31-new-year-crowd-fall-head-injury.html', nav: '本篇', title: '「現場最多的是外傷」——北市衛生局為今晚二十萬人備了八站醫護，而跌倒那一下最該護住的不是手肘' },
-  { out: '2026-12-03-minor-head-injury-conscious-not-clear.html', nav: '意識清楚', title: '「四個人送醫，意識都清楚」——田中代表會外昨天那場互毆，而「意識清楚」在急診只是起點，不是結論' },
-  { out: '2026-11-22-backward-walking-fall-lucid-interval.html', nav: '清醒期', title: '「起初她還能一手掩面坐在地上」——竹縣體育場那八分鐘，和倒退走為什麼不是把走路倒過來播' },
-  { out: '2026-10-21-chronic-subdural-hematoma-delayed.html', nav: '慢性血腫', title: '「當下看起來沒事」——那顆幾週後才長出症狀的血腫，病歷上只有五成九查得到撞擊' },
+  { out: '2027-01-01-huntington-microglia-cd22-brake.html', nav: '本篇', title: '「大腦的清道夫罷工了」——中研院前天那篇亨丁頓舞蹈症研究，真正抓到的不是偷懶，是一顆煞車' },
+  { out: '2026-12-21-parkinson-genes-dbs-timing.html', nav: '深腦刺激', title: '「年破百例的那台刀」——菲律賓團隊跨海來台大看深腦刺激，行程裡卻排了一間基因實驗室' },
+  { out: '2026-11-27-essential-tremor-misdiagnosis-focused-ultrasound.html', nav: '手抖鑑別', title: '「拿筷子、端水杯、扣鈕扣」——中山附醫前天把神波刀那套攤開，而手抖最容易出錯的一步，在機器開機之前' },
+  { out: '2026-11-10-parkinson-prodrome-protein-clearance.html', nav: '蛋白清除', title: '「怎麼把堆在腦子裡的那個蛋白清掉」——第八屆巴金森研討會前天在台北收場，而黑質那一側的帳在手抖出現之前就扣掉了快七成' },
 ];
 
 function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
@@ -267,7 +267,7 @@ ${seriesBox(related, 0)}
 ${SHARE}
 
 <footer>
-  © 2026 BrainTaiwan Media · 本文為衛教資訊，不構成個人醫療建議，如有症狀請就醫
+  © 2027 BrainTaiwan Media · 本文為衛教資訊，不構成個人醫療建議，如有症狀請就醫
 </footer>
 
 </body>
