@@ -6,21 +6,21 @@ const path = require('path');
 const SRC  = path.join(__dirname, '_src');
 const OUT  = path.join(__dirname, 'posts');
 const SITE = 'https://media.braintaiwan.com';
-const DATE = '2027.01.01';
-const SERIES = '動作障礙與神經退化';
+const DATE = '2027.01.02';
+const SERIES = '腦中風與急性救治';
 
 const article = {
-  md:  '2027-01-01-huntington-microglia-cd22-brake.md',
-  out: '2027-01-01-huntington-microglia-cd22-brake.html',
+  md:  '2027-01-02-stroke-reperfusion-nhi-payment.md',
+  out: '2027-01-02-stroke-reperfusion-nhi-payment.html',
   title: '',
-  desc: "中央研究院十二月三十日公布一項亨丁頓舞蹈症研究：生物醫學科學研究所陳儀莊與生物化學研究所安形高志的團隊發現，病人腦中負責清理廢物的微膠細胞，表面的 CD22 分子變多，清除能力跟著下降，論文刊在《Molecular Neurodegeneration》。媒體的標題是「大腦的清道夫罷工」，但清道夫沒有偷懶，是有人在牠身上踩了煞車。一九九三年跨國團隊在《Cell》找到第四號染色體上的 IT15 基因，CAG 重複超過四十次就會發病，自體顯性，孩子各有一半機率；發病多在三十到五十歲，最早的徵兆常不是抖，而是手指、嘴角、肩膀多出來的小動作。Chen 與 Lai 用健保資料庫查二〇〇〇到二〇〇七年，八年間全台一百八十二人，二〇〇七年盛行率每十萬人零點四二。CD22 坐在微膠細胞表面，訊號接上就把吞噬踩慢：二〇一九年 Pluvinage 等人在《Nature》發現老鼠一老 CD22 就變多、吞噬變差，用抗體擋下來之後清除髓鞘碎片的能力與認知測驗都回升。中研院這次在病人腦組織與模式小鼠看到同樣的 CD22 上升，推手是長期氧化壓力，而突變的亨丁頓蛋白還會壓低星狀膠細胞生產那種把 CD22 收下來的醣分子。剔掉 CD22 基因的小鼠轉棒撐得比較久、蛋白堆積與腦萎縮都減輕，但這些結果全來自小鼠，而煞車存在本身是有理由的。",
-  tag: '動作障礙 · 時事',
+  desc: "健保給付新制元旦生效：急性缺血性腦中風處置費從一萬四千五百五十九點調到一萬八千兩百五十一點，漲幅約兩成五，並新增溶栓及取栓治療處置費兩萬六千九百八十八點，健保署估每年約六千零八十四人受惠、挹注約零點三億點，整包含癌症化療、重症肺炎、複雜先天性心臟病與嚴重脊椎側彎在內約四億元。較少被提的是同批修正的另一條：夜間與假日的急性缺血性腦中風整合治療評估費由三千點加倍到六千點，且限定給經評估「不符合靜脈溶栓或導管取栓資格」的病人——健保開始替一個否定的結論付錢。取栓的證據來自二〇一六年 HERMES 五個隨機試驗、一千兩百八十七人的個案資料統合分析，校正後共同勝算比二點四九，每治療二點六人就有一人失能等級往上挪一格；但受益的只有大血管阻塞、腦組織未全死、時間仍在窗內的一小群，而要篩出這一小群，每個疑似中風的人都得跑完對時間、NIHSS、電腦斷層、血管攝影那一整套判斷。《JAMA》的時間分析顯示好處算到發作後七小時十八分就握不住，靜脈溶栓則在四點五小時內有效、越早越好。台灣二十四家醫院、一萬三千一百八十一名病人的 BTS-Stroke 計畫證明，真正能動的槓桿在流程。",
+  tag: '腦中風 · 時事',
 };
 const related = [
-  { out: '2027-01-01-huntington-microglia-cd22-brake.html', nav: '本篇', title: '「大腦的清道夫罷工了」——中研院前天那篇亨丁頓舞蹈症研究，真正抓到的不是偷懶，是一顆煞車' },
-  { out: '2026-12-21-parkinson-genes-dbs-timing.html', nav: '深腦刺激', title: '「年破百例的那台刀」——菲律賓團隊跨海來台大看深腦刺激，行程裡卻排了一間基因實驗室' },
-  { out: '2026-11-27-essential-tremor-misdiagnosis-focused-ultrasound.html', nav: '手抖鑑別', title: '「拿筷子、端水杯、扣鈕扣」——中山附醫前天把神波刀那套攤開，而手抖最容易出錯的一步，在機器開機之前' },
-  { out: '2026-11-10-parkinson-prodrome-protein-clearance.html', nav: '蛋白清除', title: '「怎麼把堆在腦子裡的那個蛋白清掉」——第八屆巴金森研討會前天在台北收場，而黑質那一側的帳在手抖出現之前就扣掉了快七成' },
+  { out: '2027-01-02-stroke-reperfusion-nhi-payment.html', nav: '本篇', title: '「評估完，結論是不能打」——元旦上路的中風新給付，把錢放在最難開口的那句話上' },
+  { out: 'tia-brain-warning.html', nav: '小中風', title: '「症狀好了，應該沒事吧」——小中風最要命的一句話' },
+  { out: 'stroke-rehab-ward-2026.html', nav: '急性後期', title: '中風後那扇窗——七月起健保復健病房上路，為什麼六個月之後就不一樣了' },
+  { out: 'trace5-basilar-stroke-tenecteplase.html', nav: '溶栓時間窗', title: '後循環中風的二十四小時——TRACE-5 打開了最危險腦中風的治療窗口' },
 ];
 
 function esc(s){ return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
